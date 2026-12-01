@@ -1,0 +1,50 @@
+[
+  {
+    "id": "marcelo-henrique",
+    "highlight": true,
+    "name": "Marcelo Henrique",
+    "role": { "pt": "Desenvolvedor de jogos Unity", "en": "Unity game developer" },
+    "context": { "pt": "Colega de equipe no El Hero, Moonite Games", "en": "Teammate on El Hero, Moonite Games" },
+    "lang": "en",
+    "quote": {
+      "en": "Rinaldo’s code is impressively clear and well-structured, which not only improved maintainability but also made collaboration with the team much easier. He approaches problems with strong logical reasoning, breaking down complex challenges into clean, effective solutions.",
+      "pt": "O código do Rinaldo é impressionantemente claro e bem estruturado, o que não só melhorou a manutenção como também facilitou muito a colaboração com o time. Ele encara os problemas com um raciocínio lógico forte, quebrando desafios complexos em soluções limpas e eficazes."
+    }
+  },
+  {
+    "id": "marcus-vinicius",
+    "highlight": true,
+    "name": "Marcus Vinícius",
+    "role": { "pt": "Desenvolvedor Unity 3D", "en": "Unity 3D developer" },
+    "context": { "pt": "Colega de equipe no El Hero, Moonite Games", "en": "Teammate on El Hero, Moonite Games" },
+    "lang": "en",
+    "quote": {
+      "en": "I had the pleasure of working alongside Rinaldo on the El Hero project, where he consistently demonstrated strong technical skills in Unity and C#, excellent problem-solving abilities (…). One of his greatest strengths is his ability to bridge the gap between programming and art, particularly when implementing complex animation systems and refining gameplay responsiveness.",
+      "pt": "Tive o prazer de trabalhar com o Rinaldo no El Hero, onde ele sempre demonstrou habilidades técnicas fortes em Unity e C# e excelente capacidade de resolver problemas (…). Um dos seus maiores pontos fortes é conectar programação e arte, especialmente ao implementar sistemas de animação complexos e refinar a responsividade do gameplay."
+    }
+  },
+  {
+    "id": "bianca-lima",
+    "highlight": false,
+    "name": "Bianca Lima",
+    "role": { "pt": "Mestra em Ciência da Computação, CIn/UFPE", "en": "M.Sc. in Computer Science, CIn/UFPE" },
+    "context": { "pt": "Colega de equipe no El Hero, Moonite Games", "en": "Teammate on El Hero, Moonite Games" },
+    "lang": "en",
+    "quote": {
+      "en": "Rinaldo shines when it comes to animation implementation. He understands that good gameplay relies on fluid movement and responsiveness. His ability to handle complex animation states and transitions significantly improved the game feel of our project.",
+      "pt": "O Rinaldo brilha na implementação de animações. Ele entende que um bom gameplay depende de movimento fluido e responsividade. Sua habilidade de lidar com estados e transições de animação complexos melhorou muito o game feel do nosso projeto."
+    }
+  },
+  {
+    "id": "guilherme-souza",
+    "highlight": false,
+    "name": "Guilherme Souza",
+    "role": { "pt": "Engenheiro de software", "en": "Software engineer" },
+    "context": { "pt": "Colega na Apple Developer Academy, UFPE", "en": "Colleague at the Apple Developer Academy, UFPE" },
+    "lang": "pt",
+    "quote": {
+      "pt": "Durante o iGuard, Rinaldo demonstrou de forma exemplar seus hard skills em programação, onde fez um papel excelente como desenvolvedor (…). Rinaldo é apreciado por todos e reconhecido por suas habilidades técnicas em Swift/SwiftUI e especialmente SpriteKit, onde fez jogos incríveis de categorias diversas.",
+      "en": "On iGuard, Rinaldo showed his programming hard skills in an exemplary way and did an excellent job as a developer (…). Rinaldo is appreciated by everyone and recognized for his technical skills in Swift/SwiftUI and especially SpriteKit, where he made amazing games across many genres."
+    }
+  }
+]

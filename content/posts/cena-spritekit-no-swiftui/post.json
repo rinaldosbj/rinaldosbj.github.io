@@ -1,0 +1,26 @@
+{
+  "slug": "cena-spritekit-no-swiftui",
+  "draft": false,
+  "date": "2023-05-06",
+  "title": {
+    "pt": "Swift: como colocar uma cena do SpriteKit numa view do SwiftUI (bônus: isActive)",
+    "en": "Swift: adding a SpriteKit scene to a SwiftUI view (bonus: isActive)"
+  },
+  "excerpt": {
+    "pt": "Passo a passo para mostrar uma cena do SpriteKit dentro do SwiftUI e, de bônus, navegar para outra tela quando o jogador toca num elemento do jogo.",
+    "en": "A step-by-step guide to showing a SpriteKit scene inside SwiftUI and, as a bonus, navigating to another screen when the player taps something in the game."
+  },
+  "tags": [
+    "Swift",
+    "SwiftUI",
+    "SpriteKit",
+    "Tutorial"
+  ],
+  "project": "",
+  "cover": "/images/posts/cena-spritekit-no-swiftui/capa.jpg",
+  "coverFocus": "22% 50%",
+  "original": {
+    "site": "Medium",
+    "url": "https://medium.com/appledeveloperacademy-ufpe/swift-adding-a-spritekit-scene-to-a-swiftui-view-bonus-isactive-b8d48d3e3db2"
+  }
+}

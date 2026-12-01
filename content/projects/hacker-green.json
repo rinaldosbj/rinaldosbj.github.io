@@ -1,0 +1,108 @@
+{
+  "id": "hacker-green",
+  "order": 52,
+  "featured": false,
+  "draft": false,
+  "category": "jam",
+  "title": "Hacker Green",
+  "tagline": {
+    "pt": "Puzzles que misturam 2D e 3D",
+    "en": "Puzzles that mix 2D and 3D"
+  },
+  "summary": {
+    "pt": "Puzzle de plataforma feito em equipe na GameJamPlus 24/25: Otto, o cientista dos Greens, usa o drone Droninho para alternar entre visões 2D e 3D e resgatar os amigos.",
+    "en": "A puzzle platformer made as a team at GameJamPlus 24/25: Otto, the Greens' scientist, uses his drone Droninho to switch between 2D and 3D views and rescue his friends."
+  },
+  "jam": {
+    "name": "GameJamPlus 24/25",
+    "theme": {
+      "pt": "",
+      "en": ""
+    },
+    "duration": {
+      "pt": "",
+      "en": ""
+    },
+    "result": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  "overview": {
+    "pt": [
+      "Hacker Green é um puzzle de plataforma que fizemos em uma equipe de cinco pessoas na GameJamPlus 24/25, uma das maiores game jams do mundo, na sede de Recife, em novembro de 2024.",
+      "Você controla Otto, o cientista maluco dos Greens, que precisa resgatar os amigos perdidos com a ajuda do Droninho. O drone permite misturar pontos de vista 2D e 3D para resolver os puzzles e vencer os minigames."
+    ],
+    "en": [
+      "Hacker Green is a puzzle platformer we made as a five-person team at GameJamPlus 24/25, one of the world's largest game jams, at its Recife site in November 2024.",
+      "You play as Otto, the Greens' mad scientist, who has to rescue his lost friends with help from Droninho. The drone lets you mix 2D and 3D viewpoints to solve the puzzles and beat the minigames."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Desenvolvimento do jogo em Unity e C#"
+    ],
+    "en": [
+      "Game development in Unity and C#"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor Unity",
+    "en": "Unity developer"
+  },
+  "period": "2024",
+  "status": "jam",
+  "platforms": [
+    "Web",
+    "Windows",
+    "macOS"
+  ],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [
+    "3D",
+    "Puzzle",
+    {
+      "pt": "Plataforma",
+      "en": "Platformer"
+    }
+  ],
+  "metrics": [],
+  "cover": "/images/projects/hacker-green/cover.jpg",
+  "icon": "/images/projects/hacker-green/icon.png",
+  "gallery": [
+    {
+      "src": "/images/projects/hacker-green/tela-1.jpg",
+      "alt": {
+        "pt": "Plataformas de madeira sobre cogumelos gigantes, com a visão de cima do tablet",
+        "en": "Wooden platforms over giant mushrooms, with the tablet's top-down view"
+      }
+    },
+    {
+      "src": "/images/projects/hacker-green/tela-2.jpg",
+      "alt": {
+        "pt": "Labirinto verde visto de cima pelo drone",
+        "en": "A green maze seen from above through the drone"
+      }
+    },
+    {
+      "src": "/images/projects/hacker-green/tela-3.jpg",
+      "alt": {
+        "pt": "Fase escura com caixas que o drone pode pegar e arremessar",
+        "en": "A dark level with boxes the drone can grab and toss"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "itch",
+      "url": "https://shoklcs.itch.io/hacker-green",
+      "label": {
+        "pt": "Jogar no itch.io",
+        "en": "Play on itch.io"
+      }
+    }
+  ]
+}

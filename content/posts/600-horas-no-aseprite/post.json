@@ -1,0 +1,28 @@
+{
+  "slug": "600-horas-no-aseprite",
+  "draft": false,
+  "date": "2025-11-13",
+  "title": {
+    "pt": "600 horas no Aseprite e o que aprendi além dos pixels",
+    "en": "600 hours in Aseprite and what I learned beyond the pixels"
+  },
+  "excerpt": {
+    "pt": "Quase 600 horas desenhando pixel por pixel me ensinaram que ser desenvolvedor de jogos é ser flexível.",
+    "en": "Almost 600 hours drawing pixel by pixel taught me that being a game developer means being flexible."
+  },
+  "tags": [
+    "Pixel art",
+    "Aseprite",
+    {
+      "pt": "Carreira",
+      "en": "Career"
+    }
+  ],
+  "project": "",
+  "cover": "/images/posts/600-horas-no-aseprite/capa.jpg",
+  "coverFocus": "60% 50%",
+  "original": {
+    "site": "LinkedIn",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7394816546079948800/"
+  }
+}

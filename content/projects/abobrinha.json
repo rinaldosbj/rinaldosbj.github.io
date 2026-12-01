@@ -1,0 +1,121 @@
+{
+  "id": "abobrinha",
+  "order": 6,
+  "featured": false,
+  "draft": false,
+  "category": "main",
+  "title": "Abobrinha",
+  "tagline": {
+    "pt": "As aventuras do cabeça de abóbora",
+    "en": "The adventures of the pumpkin head"
+  },
+  "summary": {
+    "pt": "Platformer 2D em pixel art que fiz sozinho na Unity para dominar a ferramenta: quatro fases com pulo duplo, poder de explosão, vidas, checkpoints, inimigos e passagens secretas, numa noite de Halloween.",
+    "en": "A 2D pixel art platformer I made on my own in Unity to really learn the engine: four levels with double jump, an explosion power, lives, checkpoints, enemies and secret passages, on a Halloween night."
+  },
+  "overview": {
+    "pt": [
+      "Abobrinha é um jogo de plataforma 2D em pixel art que desenvolvi sozinho na Unity, logo depois da Apple Developer Academy. Foi o projeto em que mergulhei de verdade na ferramenta: em vez de seguir um tutorial, decidi implementar por conta própria tudo o que um platformer completo precisa.",
+      "Você controla um pequeno ser de cabeça de abóbora que, a cada noite de Halloween, sai para resgatar as almas perdidas que precisam voltar para casa. Para isso, ele atravessa fases cheias de plataformas, espinhos e inimigos, contando com a própria agilidade.",
+      "São quatro fases, além das telas de início, fim e game over. O personagem corre, pula, se abaixa para olhar para baixo e ganha pulo duplo e um poder de explosão que derrota inimigos. Há vidas, almas para coletar, checkpoints com bandeira, plataformas que se movem, inimigos que patrulham sem cair das bordas, passagens secretas que ficam transparentes quando você entra nelas e um fundo com parallax. A pontuação, as vidas e os poderes são salvos de uma fase para a outra.",
+      "O jogo roda no navegador, pelo itch.io, e o código está aberto no GitHub."
+    ],
+    "en": [
+      "Abobrinha (Portuguese for zucchini, a playful name for the pumpkin-headed hero) is a 2D pixel art platformer I developed on my own in Unity, right after the Apple Developer Academy. It's the project where I really dug into the engine: instead of following a tutorial, I set out to build everything a complete platformer needs by myself.",
+      "You play as a small pumpkin-headed creature who, every Halloween night, goes out to rescue the lost souls that need to find their way home. To do that, he crosses levels full of platforms, spikes and enemies, relying on his agility.",
+      "There are four levels, plus start, ending and game over screens. The character runs, jumps, crouches to look down, and unlocks a double jump and an explosion power that defeats enemies. There are lives, souls to collect, flag checkpoints, moving platforms, enemies that patrol without falling off ledges, secret passages that turn transparent when you step inside, and a parallax background. Score, lives and powers carry over from one level to the next.",
+      "The game runs in the browser on itch.io, and the code is open on GitHub."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Programação em C#: movimento, pulo duplo, poder de explosão e vidas",
+      "Checkpoints e progresso salvo entre as fases",
+      "Inimigos com patrulha que não caem das bordas",
+      "Plataformas móveis, passagens secretas e parallax",
+      "Level design das quatro fases"
+    ],
+    "en": [
+      "C# programming: movement, double jump, explosion power and lives",
+      "Checkpoints and progress saved between levels",
+      "Patrolling enemies that don't walk off ledges",
+      "Moving platforms, secret passages and parallax",
+      "Level design for all four levels"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor solo",
+    "en": "Solo developer"
+  },
+  "period": "2023 – 2024",
+  "status": "in-development",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [
+    "2D",
+    "Pixel art",
+    {
+      "pt": "Plataforma",
+      "en": "Platformer"
+    },
+    "Halloween"
+  ],
+  "metrics": [],
+  "cover": "/images/projects/abobrinha/cover.jpg",
+  "icon": "/images/projects/abobrinha/icon.png",
+  "gallery": [
+    {
+      "src": "/images/projects/abobrinha/tela-inicial.jpg",
+      "alt": {
+        "pt": "Tela inicial do Abobrinha, com o logo sobre um cemitério à noite e o texto Press any key to Start",
+        "en": "Abobrinha's title screen, with the logo over a graveyard at night and the text Press any key to Start"
+      },
+      "caption": {
+        "pt": "Tela inicial",
+        "en": "Title screen"
+      }
+    },
+    {
+      "src": "/images/projects/abobrinha/checkpoint.jpg",
+      "alt": {
+        "pt": "O cabeça de abóbora ao lado de uma bandeira de checkpoint, com almas flutuando sobre as plataformas e espinhos no canto",
+        "en": "The pumpkin head next to a checkpoint flag, with souls floating over the platforms and spikes in the corner"
+      },
+      "caption": {
+        "pt": "Checkpoint e almas para resgatar",
+        "en": "A checkpoint and souls to rescue"
+      }
+    },
+    {
+      "src": "/images/projects/abobrinha/plataformas.jpg",
+      "alt": {
+        "pt": "Plataformas que sobem e descem em trilhos, com espinhos e um porco-espinho inimigo",
+        "en": "Platforms moving up and down on rails, with spikes and a hedgehog enemy"
+      },
+      "caption": {
+        "pt": "Plataformas móveis, espinhos e inimigos",
+        "en": "Moving platforms, spikes and enemies"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "itch",
+      "url": "https://rinaldosbj.itch.io/abobrinha",
+      "label": {
+        "pt": "Jogar no navegador (itch.io)",
+        "en": "Play in the browser (itch.io)"
+      }
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/rinaldosbj/Abobrinha"
+    }
+  ],
+  "transition": "soul"
+}

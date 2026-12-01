@@ -1,0 +1,28 @@
+{
+  "slug": "dois-anos-na-unity",
+  "draft": false,
+  "date": "2025-10-08",
+  "title": {
+    "pt": "Dois anos desenvolvendo jogos na Unity",
+    "en": "Two years developing games in Unity"
+  },
+  "excerpt": {
+    "pt": "Do primeiro protótipo seguindo tutorial às game jams e ao El Hero: o que aprendi começando antes de saber tudo.",
+    "en": "From my first tutorial-driven prototype to game jams and El Hero: what I learned by starting before I knew everything."
+  },
+  "tags": [
+    "Unity",
+    {
+      "pt": "Carreira",
+      "en": "Career"
+    },
+    "Game jams"
+  ],
+  "project": "",
+  "cover": "/images/posts/dois-anos-na-unity/slide-1.jpg",
+  "coverFocus": "50% 30%",
+  "original": {
+    "site": "LinkedIn",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7381788294419918849/"
+  }
+}

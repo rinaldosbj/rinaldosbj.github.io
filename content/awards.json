@@ -1,0 +1,177 @@
+[
+  {
+    "id": "web-summit-rio-2026-impacto",
+    "highlight": true,
+    "kind": "recognition",
+    "year": 2026,
+    "title": {
+      "pt": "Selo Startup de Impacto",
+      "en": "Impact Startup seal"
+    },
+    "org": "Web Summit Rio 2026",
+    "project": "cris-e-bento",
+    "projectLabel": "",
+    "description": {
+      "pt": "Cris e Bento expôs no programa ALPHA, na categoria Educação, e recebeu o selo de Startup de Impacto.",
+      "en": "Cris e Bento exhibited in the ALPHA startup program, Education category, and received the Impact Startup seal."
+    },
+    "images": [
+      {
+        "src": "/images/awards/web-summit-rio-estande.jpg",
+        "alt": {
+          "pt": "Estande do Cris e Bento no Web Summit Rio, com o jogo rodando no notebook e no iPad",
+          "en": "Cris e Bento booth at Web Summit Rio, with the game running on a laptop and an iPad"
+        }
+      }
+    ],
+    "link": ""
+  },
+  {
+    "id": "campus-mobile-14-finalista",
+    "highlight": true,
+    "kind": "finalist",
+    "year": 2026,
+    "title": {
+      "pt": "Finalista da 14ª edição, categoria Entretenimento",
+      "en": "Finalist, 14th edition, Entertainment category"
+    },
+    "org": "Campus Mobile, Instituto Claro",
+    "project": "cris-e-bento",
+    "projectLabel": "",
+    "description": {
+      "pt": "Selecionado entre os finalistas nacionais e levado até a etapa de finalização de protótipos.",
+      "en": "Selected among the national finalists and taken through the prototype-completion stage."
+    },
+    "images": [
+      {
+        "src": "/images/awards/campus-mobile-14.jpg",
+        "alt": {
+          "pt": "Rinaldo no palco do Campus Mobile recebendo o prêmio de finalista do Cris e Bento, com a bandeira de Pernambuco",
+          "en": "Rinaldo on the Campus Mobile stage receiving the finalist prize for Cris e Bento, holding the Pernambuco flag"
+        }
+      }
+    ],
+    "link": ""
+  },
+  {
+    "id": "porto-digital-pre-incubacao",
+    "highlight": true,
+    "kind": "winner",
+    "year": 2026,
+    "title": {
+      "pt": "1º lugar na Pré-Incubação 2026.1",
+      "en": "1st place, Pre-Incubation 2026.1"
+    },
+    "org": "Porto Digital",
+    "project": "cris-e-bento",
+    "projectLabel": "",
+    "description": {
+      "pt": "Cris e Bento ficou em primeiro lugar entre as startups da turma 2026.1 do programa de pré-incubação.",
+      "en": "Cris e Bento took first place among the startups in the 2026.1 pre-incubation cohort."
+    },
+    "images": [
+      {
+        "src": "/images/awards/porto-digital-pre-incubacao-equipe.jpg",
+        "alt": {
+          "pt": "Rinaldo e Crislayne, da equipe do Cris e Bento, segurando o troféu de 1º lugar da Pré-Incubação 2026.1 do Porto Digital",
+          "en": "Rinaldo and Crislayne from the Cris e Bento team holding the 1st place trophy from Porto Digital Pre-Incubation 2026.1"
+        }
+      },
+      {
+        "src": "/images/awards/porto-digital-pre-incubacao-trofeu.jpg",
+        "alt": {
+          "pt": "Troféu de 1º lugar da Pré-Incubação 2026.1 do Porto Digital",
+          "en": "1st place trophy from Porto Digital Pre-Incubation 2026.1"
+        }
+      }
+    ],
+    "link": ""
+  },
+  {
+    "id": "parquetec-pre-incubacao",
+    "highlight": false,
+    "kind": "selection",
+    "year": 2026,
+    "title": {
+      "pt": "Startup pré-incubada",
+      "en": "Pre-incubated startup"
+    },
+    "org": "parque.tec",
+    "project": "cris-e-bento",
+    "projectLabel": "",
+    "description": {
+      "pt": "Cris e Bento foi selecionado para a pré-incubação do parque.tec, com encontros do Sebrae Startups ao longo do programa.",
+      "en": "Cris e Bento was selected for parque.tec's pre-incubation program, which included Sebrae Startups sessions."
+    },
+    "images": [
+      {
+        "src": "/images/awards/parquetec-apresentacao.jpg",
+        "alt": {
+          "pt": "Rinaldo apresentando o Cris e Bento para a banca da pré-incubação do parque.tec",
+          "en": "Rinaldo presenting Cris e Bento to the parque.tec pre-incubation panel"
+        }
+      },
+      {
+        "src": "/images/awards/parquetec-sebrae-startups.jpg",
+        "alt": {
+          "pt": "Selfie de Rinaldo com a turma do Sebrae Startups na pré-incubação do parque.tec",
+          "en": "Rinaldo's selfie with the Sebrae Startups cohort during parque.tec pre-incubation"
+        }
+      }
+    ],
+    "link": ""
+  },
+  {
+    "id": "swift-student-challenge-2024",
+    "highlight": true,
+    "kind": "winner",
+    "year": 2024,
+    "title": {
+      "pt": "Vencedor do Swift Student Challenge",
+      "en": "Swift Student Challenge winner"
+    },
+    "org": "Apple, WWDC24",
+    "project": "an-otter-time",
+    "projectLabel": "",
+    "description": {
+      "pt": "Projeto individual premiado pela Apple no desafio anual para estudantes da WWDC: o An Otter Time, um jogo que ensina funções recursivas.",
+      "en": "Solo project recognized by Apple in WWDC's annual student challenge: An Otter Time, a game that teaches recursive functions."
+    },
+    "images": [
+      {
+        "src": "/images/awards/swift-student-challenge-2024.jpg",
+        "alt": {
+          "pt": "Arte de vencedor do Swift Student Challenge, com o logo do Swift e confetes",
+          "en": "Swift Student Challenge winner artwork, with the Swift logo and confetti"
+        }
+      }
+    ],
+    "link": "https://www.wwdcscholars.com/s/E7638444-5A03-437F-B131-A73470E48044/2024"
+  },
+  {
+    "id": "campus-mobile-12-finalista",
+    "highlight": false,
+    "kind": "finalist",
+    "year": 2024,
+    "title": {
+      "pt": "Finalista da 12ª edição, categoria Diversidade",
+      "en": "Finalist, 12th edition, Diversity category"
+    },
+    "org": "Campus Mobile, Instituto Claro",
+    "project": "cronicas-de-liro",
+    "description": {
+      "pt": "Finalista nacional com Crônicas de Liro, da Zun Games, na categoria Diversidade. A final teve uma semana presencial de imersão, com maratona de programação, palestras e oficinas, e mais três meses de pesquisa, validação e refinamento do protótipo.",
+      "en": "National finalist with Crônicas de Liro, by Zun Games, in the Diversity category. The final stage included an in-person immersion week with a programming marathon, talks and workshops, followed by three months of research, validation and prototype refinement."
+    },
+    "images": [
+      {
+        "src": "/images/awards/campus-mobile-12-zun-games.jpg",
+        "alt": {
+          "pt": "Rinaldo segurando o prêmio de finalista da Zun Games no Campus Mobile, 12ª edição",
+          "en": "Rinaldo holding the Zun Games finalist prize at Campus Mobile, 12th edition"
+        }
+      }
+    ],
+    "link": ""
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "name": "Rinaldo Júnior",
+  "role": {
+    "pt": "Desenvolvedor de jogos e designer",
+    "en": "Game developer and designer"
+  },
+  "status": {
+    "show": false,
+    "pt": "Aberto a vagas em estúdios de jogos",
+    "en": "Open to roles at game studios"
+  },
+  "headline": {
+    "pt": "Sou programador de jogos em Unity e C#. Trabalho com gameplay, sistemas, multiplayer, animação e performance, e já levei projetos do protótipo à loja, de um battle royale com mais de 1 milhão de downloads a jogos independentes premiados. Também tenho experiência com acessibilidade e pixel art.",
+    "en": "I'm a game programmer working in Unity and C#. I work on gameplay, systems, multiplayer, animation and performance, and I've taken projects from prototype to store release, from a battle royale with over 1 million downloads to award-winning indie games. I also have experience with accessibility and pixel art."
+  },
+  "location": {
+    "pt": "Recife, Brasil",
+    "en": "Recife, Brazil"
+  },
+  "timezone": "UTC−3",
+  "email": "rinaldobrs@gmail.com",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rinaldosbj"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rinaldosbj/"
+    },
+    {
+      "label": "itch.io",
+      "url": "https://rinaldosbj.itch.io"
+    }
+  ],
+  "heroProject": "el-hero",
+  "cv": {
+    "pt": "/cv/rinaldo-junior-cv-pt.pdf",
+    "en": "/cv/rinaldo-junior-cv-en.pdf"
+  },
+  "contact": {
+    "formEndpoint": "",
+    "intro": {
+      "pt": "Tem uma vaga, um projeto ou só quer trocar uma ideia sobre jogos?",
+      "en": "Hiring, starting a project, or just want to talk games?"
+    }
+  },
+  "seo": {
+    "siteUrl": "",
+    "description": {
+      "pt": "Portfólio de Rinaldo Júnior, desenvolvedor de jogos em Unity e no ecossistema Apple.",
+      "en": "Portfolio of Rinaldo Júnior, game developer working in Unity and across Apple platforms."
+    }
+  }
+}

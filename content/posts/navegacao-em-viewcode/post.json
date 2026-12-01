@@ -1,0 +1,20 @@
+{
+  "slug": "navegacao-em-viewcode",
+  "draft": false,
+  "date": "2022-09-29",
+  "title": {
+    "pt": "Como navegar entre telas com botões e células de tableView em ViewCode",
+    "en": "How to navigate between views using buttons and tableViewCells in ViewCode (programmatically)"
+  },
+  "excerpt": {
+    "pt": "Passo a passo em UIKit, sem storyboard: configurar o projeto em ViewCode, abrir uma nova tela com um botão e com o toque numa célula de uma tableView.",
+    "en": "A step-by-step UIKit guide without storyboards: set up the project in ViewCode, then open a new screen from a button and from a tap on a tableView cell."
+  },
+  "tags": ["Swift", "UIKit", "ViewCode", "Tutorial"],
+  "project": "",
+  "cover": "/images/posts/navegacao-em-viewcode/tableview-simulador.jpg",
+  "original": {
+    "site": "Medium",
+    "url": "https://medium.com/appledeveloperacademy-ufpe/how-to-navigate-in-between-views-using-buttons-and-tableviewcells-in-viewcode-programmatically-1c9e0964ae6a"
+  }
+}

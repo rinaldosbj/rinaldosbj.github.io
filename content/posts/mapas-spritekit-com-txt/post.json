@@ -1,0 +1,27 @@
+{
+  "slug": "mapas-spritekit-com-txt",
+  "draft": false,
+  "date": "2023-04-20",
+  "title": {
+    "pt": "Mapas fáceis no SpriteKit lendo arquivos .txt (Tile Map)",
+    "en": "Easy SpriteKit map creation by reading txt files (Tile Map)"
+  },
+  "excerpt": {
+    "pt": "O que é um tile map, para que ele serve, por que usar no SpriteKit e como montar as fases de um jogo a partir de um simples arquivo de texto.",
+    "en": "What a tile map is, what it's for, why use it in SpriteKit, and how to build a game's levels from a plain text file."
+  },
+  "tags": [
+    "Swift",
+    "SpriteKit",
+    "Tile map",
+    "Game dev",
+    "Tutorial"
+  ],
+  "project": "",
+  "cover": "/images/posts/mapas-spritekit-com-txt/capa.jpg",
+  "coverFocus": "62% 50%",
+  "original": {
+    "site": "Medium",
+    "url": "https://medium.com/appledeveloperacademy-ufpe/easy-spritekit-map-creation-by-reading-txt-files-tile-map-fb92f07bbf6c"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "pixel-art-para-iniciantes",
+  "draft": false,
+  "date": "2023-03-07",
+  "title": {
+    "pt": "Manual de sobrevivência para iniciantes em pixel art: como aprender a aprender?",
+    "en": "A survival guide for pixel art beginners: how to learn how to learn?"
+  },
+  "excerpt": {
+    "pt": "Onde buscar referências, a diferença entre referência, inspiração e plágio, prós e contras de Piskel, Adobe e Aseprite, e dicas para quem está começando.",
+    "en": "Where to find references, the difference between reference, inspiration and plagiarism, the pros and cons of Piskel, Adobe and Aseprite, and tips for beginners."
+  },
+  "tags": ["Pixel art", "Game art", { "pt": "Processo criativo", "en": "Creative process" }],
+  "coauthors": [
+    { "name": "Ryan Lucas", "url": "https://medium.com/u/288768f41dbe" },
+    { "name": "Victor Kammerer", "url": "https://medium.com/u/b285fabc5f30" }
+  ],
+  "project": "",
+  "cover": "/images/posts/pixel-art-para-iniciantes/capa.jpg",
+  "original": {
+    "site": "Medium",
+    "url": "https://medium.com/appledeveloperacademy-ufpe/manual-de-sobreviv%C3%AAncia-para-iniciantes-em-pixel-art-como-aprender-a-aprender-a85eb16eeb41"
+  }
+}

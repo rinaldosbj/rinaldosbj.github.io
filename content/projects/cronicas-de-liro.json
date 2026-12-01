@@ -1,0 +1,109 @@
+{
+  "id": "cronicas-de-liro",
+  "order": 5,
+  "featured": false,
+  "draft": false,
+  "category": "main",
+  "title": "Crônicas de Liro",
+  "tagline": {
+    "pt": "Um cordel para jogar mesmo sem ver",
+    "en": "A cordel tale you can play without seeing"
+  },
+  "summary": {
+    "pt": "Jogo para Android que se joga mesmo sem ver: Liro, um menino-morcego do sertão, foge pela caverna desviando de obstáculos, e as escolhas mudam a história. Finalista do Campus Mobile 2024, na categoria Diversidade.",
+    "en": "An Android game you can play without seeing: Liro, a bat boy from the sertão, flies through a cave dodging obstacles, and your choices change the story. Campus Mobile 2024 finalist in the Diversity category."
+  },
+  "overview": {
+    "pt": [
+      "Crônicas de Liro é um jogo da Zun Games, estúdio que nasceu com a missão de criar experiências de lazer inclusivas para pessoas cegas ou com baixa visão. Ele foi feito para ser jogado mesmo sem ver.",
+      "A história é contada como um cordel: Liro, um menino-vampiro do sertão nordestino, desperta quando os homens chegam devastando a terra e sai para protegê-la. Na forma de morcego, ele voa desviando de pedras, plantas e bichos, e as escolhas do jogador podem levar a caminhos inesperados. O visual lembra a xilogravura dos folhetos de cordel.",
+      "Fizemos o jogo na semana imersiva do Campus Mobile 2024, do Instituto Claro, em uma equipe de três pessoas. Ele nos levou à final, na categoria Diversidade, seguida de três meses de pesquisa, validação e refinamento do protótipo."
+    ],
+    "en": [
+      "Crônicas de Liro is a game by Zun Games, a studio founded to create inclusive leisure experiences for blind and low-vision people. It was made to be played even without seeing.",
+      "The story is told as a cordel, the rhymed folk poetry of Brazil's Northeast: Liro, a vampire boy from the sertão, wakes up when men arrive to devastate the land and sets out to protect it. As a bat, he flies dodging rocks, plants and animals, and the player's choices can lead to unexpected paths. The art echoes the woodcut prints of cordel booklets.",
+      "We made it during the Campus Mobile 2024 immersion week, from Instituto Claro, as a team of three. It took us to the final, in the Diversity category, followed by three months of research, validation and prototype refinement."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Desenvolvimento do jogo em Unity e C#"
+    ],
+    "en": [
+      "Game development in Unity and C#"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor Unity",
+    "en": "Unity developer"
+  },
+  "studio": "Zun Games",
+  "period": "2024",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [
+    {
+      "pt": "Acessibilidade",
+      "en": "Accessibility"
+    },
+    {
+      "pt": "Runner",
+      "en": "Runner"
+    },
+    {
+      "pt": "Narrativa",
+      "en": "Narrative"
+    },
+    "Mobile"
+  ],
+  "metrics": [],
+  "cover": "/images/projects/cronicas-de-liro/cover.jpg",
+  "icon": "/images/projects/cronicas-de-liro/icon.png",
+  "gallery": [
+    {
+      "src": "/images/projects/cronicas-de-liro/tela-1.jpg",
+      "alt": {
+        "pt": "Tela inicial de As Crônicas de Liro no celular, em preto e branco, com o Liro de chapéu de couro",
+        "en": "As Crônicas de Liro title screen on a phone, in black and white, with Liro wearing a leather hat"
+      },
+      "caption": {
+        "pt": "Tela inicial",
+        "en": "Title screen"
+      }
+    },
+    {
+      "src": "/images/projects/cronicas-de-liro/tela-2.jpg",
+      "alt": {
+        "pt": "Liro em forma de morcego voando por um corredor escuro de pedras",
+        "en": "Liro as a bat flying down a dark corridor of rocks"
+      },
+      "caption": {
+        "pt": "Liro voando na caverna",
+        "en": "Liro flying through the cave"
+      }
+    },
+    {
+      "src": "/images/projects/cronicas-de-liro/tela-3.jpg",
+      "alt": {
+        "pt": "O morcego desviando de obstáculos numa trilha clara",
+        "en": "The bat dodging obstacles on a light path"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "itch",
+      "url": "https://rinaldosbj.itch.io/cronicas-de-liro",
+      "label": {
+        "pt": "Baixar para Android no itch.io",
+        "en": "Download for Android on itch.io"
+      }
+    }
+  ],
+  "transition": "bats"
+}

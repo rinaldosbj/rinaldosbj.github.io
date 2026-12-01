@@ -1,0 +1,410 @@
+{
+  "photo": "/images/about/rinaldo.jpg",
+  "avatar": "/images/about/rinaldo-avatar.jpg",
+  "galleryTitle": {
+    "pt": "Em eventos",
+    "en": "At events"
+  },
+  "gallery": [
+    {
+      "src": "/images/about/web-summit-rio.jpg",
+      "alt": {
+        "pt": "Rinaldo em frente ao letreiro do Web Summit Rio",
+        "en": "Rinaldo in front of the Web Summit Rio sign"
+      },
+      "caption": {
+        "pt": "Web Summit Rio 2026",
+        "en": "Web Summit Rio 2026"
+      }
+    },
+    {
+      "src": "/images/about/web-summit-palco.jpg",
+      "alt": {
+        "pt": "Selfie de Rinaldo diante do palco principal do Web Summit",
+        "en": "Rinaldo's selfie in front of the Web Summit main stage"
+      },
+      "caption": {
+        "pt": "Palco principal do Web Summit Rio",
+        "en": "Web Summit Rio main stage"
+      }
+    },
+    {
+      "src": "/images/awards/campus-mobile-14.jpg",
+      "alt": {
+        "pt": "Rinaldo no palco do Campus Mobile recebendo o prêmio de finalista do Cris e Bento",
+        "en": "Rinaldo on the Campus Mobile stage receiving the finalist prize for Cris e Bento"
+      },
+      "caption": {
+        "pt": "Final do Campus Mobile, 14ª edição",
+        "en": "Campus Mobile finals, 14th edition"
+      }
+    },
+    {
+      "src": "/images/awards/campus-mobile-12-zun-games.jpg",
+      "alt": {
+        "pt": "Rinaldo e grupo com o prêmio de finalista da Zun Games no Campus Mobile",
+        "en": "Rinaldo and group with the Zun Games finalist prize at Campus Mobile"
+      },
+      "caption": {
+        "pt": "Campus Mobile, 12ª edição, com a Zun Games",
+        "en": "Campus Mobile 12th edition, with Zun Games"
+      }
+    }
+  ],
+  "bio": {
+    "pt": [
+      "Sou desenvolvedor de jogos em Recife. Passei quase dois anos como desenvolvedor Unity 3D na Moonite Games, onde implementei mecânicas de gameplay, interfaces, sistemas de animação e cinemática inversa, e otimizei jogos para rodar bem em celulares.",
+      "Antes disso, fiz parte da Apple Developer Academy na UFPE, criando jogos e apps para iOS, macOS e watchOS em equipes multidisciplinares, da ideação e pesquisa ao protótipo e à publicação.",
+      "Acessibilidade em jogos é uma das minhas especialidades: ela guiou o Wave Pong, jogável por pessoas cegas, e foi o tema da mesa redonda de que participei no Rec'n'Play 2025. Também desenho, inclusive em pixel art, e uso isso quando o projeto pede. Hoje curso Ciência da Computação na UFPE e procuro uma vaga em um estúdio onde eu possa contribuir com gameplay, sistemas e acabamento."
+    ],
+    "en": [
+      "I'm a game developer based in Recife, Brazil. I spent nearly two years as a Unity 3D developer at Moonite Games, where I implemented gameplay mechanics, UI, animation systems and inverse kinematics, and optimized games to run well on phones.",
+      "Before that I was part of the Apple Developer Academy at UFPE, building games and apps for iOS, macOS and watchOS in multidisciplinary teams, from ideation and research through prototyping and release.",
+      "Accessibility in games is one of my specialties: it shaped Wave Pong, which blind players can play, and it was the topic of the panel I joined at Rec'n'Play 2025. I also draw, including pixel art, and bring it in when a project calls for it. I'm currently studying Computer Science at UFPE and looking for a studio role where I can contribute to gameplay, systems and polish."
+    ]
+  },
+  "experience": [
+    {
+      "org": "Moonite Games",
+      "role": {
+        "pt": "Desenvolvedor de jogos 3D",
+        "en": "3D game developer"
+      },
+      "start": "2024-04",
+      "end": "2025-12",
+      "description": {
+        "pt": "Desenvolvimento de jogos 3D para celulares em Unity e C#. Em El Hero, o primeiro battle royale 100% brasileiro, que chegou ao 1º lugar na App Store e no Google Play e passou de 1 milhão de downloads, implementei todos os veículos (bike e carro, com animações em IK e multiplayer pelo servidor), o sistema de animações do multiplayer, a mecânica de reviver em equipe e HUDs de personagem customizáveis, além de cuidar da manutenção, da escalabilidade e da performance do código.",
+        "en": "3D mobile game development in Unity and C#. On El Hero, the first battle royale made entirely in Brazil, which reached #1 on the App Store and Google Play and passed 1 million downloads, I built every vehicle (bike and car, with IK animation and server-side multiplayer), the multiplayer animation system, the team revive mechanic and customizable character HUDs, and worked on code maintenance, scalability and performance."
+      }
+    },
+    {
+      "org": "PET-Informática, CIn UFPE",
+      "role": {
+        "pt": "Membro bolsista",
+        "en": "Scholarship member"
+      },
+      "start": "2024-04",
+      "end": "2025-03",
+      "description": {
+        "pt": "Grupo de estudantes do Centro de Informática que atua em ensino, pesquisa e extensão para melhorar a experiência da graduação para toda a comunidade acadêmica.",
+        "en": "A group of students at the Center for Informatics working on teaching, research and outreach to improve the undergraduate experience for the whole academic community."
+      }
+    },
+    {
+      "org": "Apple Developer Academy, UFPE",
+      "role": {
+        "pt": "Desenvolvedor Apple",
+        "en": "Apple developer"
+      },
+      "start": "2022-01",
+      "end": "2023-12",
+      "description": {
+        "pt": "Jogos e aplicativos para iOS, macOS e watchOS seguindo o Challenge Based Learning da Apple, da ideação e pesquisa até a prototipagem e o desenvolvimento. Entre os projetos: Wave Pong, o jogo Miau Little Helper, o Receitinha (culinária para dar mais autonomia a crianças autistas) e o iGuard (guia de primeiros socorros e sinais vitais no Apple Watch, em que também ilustrei o mascote).",
+        "en": "Games and apps for iOS, macOS and watchOS using Apple's Challenge Based Learning, from ideation and research through prototyping and development. Projects included Wave Pong, the game Miau Little Helper, Receitinha (cooking to give autistic children more autonomy) and iGuard (a first aid guide with vital signs on Apple Watch, where I also illustrated the mascot)."
+      }
+    },
+    {
+      "org": "UFPE",
+      "role": {
+        "pt": "Bolsista de desenvolvimento e pesquisa",
+        "en": "Development and research fellow"
+      },
+      "start": "2023-04",
+      "end": "2023-06",
+      "description": {
+        "pt": "Participei da criação de um laboratório de soluções digitais voltado ao mercado de marketing de dados.",
+        "en": "Helped set up a digital solutions lab focused on the data marketing industry."
+      }
+    },
+    {
+      "org": "UFPE",
+      "role": {
+        "pt": "Monitor de Computação Eletrônica",
+        "en": "Teaching assistant, Electronic Computing"
+      },
+      "start": "2021-04",
+      "end": "2021-09",
+      "description": {
+        "pt": "Atividades e suporte para mais de 250 estudantes em programação e linguagem C.",
+        "en": "Built exercises and supported more than 250 students in programming and the C language."
+      }
+    }
+  ],
+  "talks": [
+    {
+      "date": "2026-03",
+      "title": {
+        "pt": "Acessibilidade em jogos: a trajetória da Zun Games",
+        "en": "Accessibility in games: the Zun Games story"
+      },
+      "event": "Universidade Católica de Pernambuco (UNICAP)",
+      "place": {
+        "pt": "Online",
+        "en": "Online"
+      },
+      "format": {
+        "pt": "Aula convidada, online",
+        "en": "Guest lecture, online"
+      },
+      "description": {
+        "pt": "Com Mariane Vilarim, para uma turma de Jogos Digitais que cursava uma disciplina de acessibilidade em jogos: os aprendizados e desafios de Crônicas de Liro e Wave Pong, boas práticas de acessibilidade e feedback sobre as ideias dos alunos.",
+        "en": "With Mariane Vilarim, for a Digital Games class taking a course on accessibility in games: lessons and challenges from Crônicas de Liro and Wave Pong, accessibility practices and feedback on the students' ideas."
+      },
+      "images": [
+        {
+          "src": "/images/about/unicap-2026.jpg",
+          "alt": {
+            "pt": "Chamada de vídeo com Rinaldo, Mariane Vilarim e a turma de Jogos Digitais da UNICAP no laboratório",
+            "en": "Video call with Rinaldo, Mariane Vilarim and the UNICAP Digital Games class in their lab"
+          }
+        }
+      ],
+      "link": ""
+    },
+    {
+      "date": "2025-10-15",
+      "title": {
+        "pt": "Desafios e possibilidades na construção de jogos digitais acessíveis",
+        "en": "Challenges and possibilities in building accessible digital games"
+      },
+      "event": "Rec'n'Play 2025",
+      "place": {
+        "pt": "Moinho Recife, Recife",
+        "en": "Moinho Recife, Recife, Brazil"
+      },
+      "format": {
+        "pt": "Mesa redonda",
+        "en": "Panel"
+      },
+      "description": {
+        "pt": "Representei a Zun Games, estúdio de jogos acessíveis para pessoas cegas ou com baixa visão, ao lado da designer Mariane Vilarim, numa mesa mediada pelo Instituto Eficientes, com a presidente Larissa Pontes, sobre como criar jogos que pessoas com deficiência possam jogar.",
+        "en": "I represented Zun Games, a studio making accessible games for blind and low-vision players, alongside designer Mariane Vilarim, in a panel hosted by Instituto Eficientes with its president Larissa Pontes, on building games that people with disabilities can play."
+      },
+      "images": [
+        {
+          "src": "/images/about/recnplay-2025.jpg",
+          "alt": {
+            "pt": "Rinaldo, Larissa Pontes e Mariane Vilarim sentados no espaço da mesa redonda do Rec'n'Play",
+            "en": "Rinaldo, Larissa Pontes and Mariane Vilarim seated at the Rec'n'Play panel space"
+          }
+        },
+        {
+          "src": "/images/about/recnplay-2025-card.jpg",
+          "alt": {
+            "pt": "Card de divulgação da mesa redonda no Rec'n'Play 2025, com Larissa Pontes, Mariane Vilarim e Rinaldo Junior",
+            "en": "Promo card for the Rec'n'Play 2025 panel featuring Larissa Pontes, Mariane Vilarim and Rinaldo Junior"
+          }
+        }
+      ],
+      "link": ""
+    },
+    {
+      "date": "2023-07-14",
+      "title": {
+        "pt": "Game design com a técnica do Twist",
+        "en": "Game design with the Twist technique"
+      },
+      "event": "Open Day da Apple Developer Academy",
+      "place": {
+        "pt": "UFPE, Recife",
+        "en": "UFPE, Recife, Brazil"
+      },
+      "format": {
+        "pt": "Workshop",
+        "en": "Workshop"
+      },
+      "description": {
+        "pt": "Com Victor Kammerer e Lucas Souza: um workshop dinâmico de game design e desenvolvimento de jogos em que os participantes criaram conceitos de jogos usando a técnica do Twist.",
+        "en": "With Victor Kammerer and Lucas Souza: a hands-on game design and development workshop where participants created game concepts using the Twist technique."
+      },
+      "images": [
+        {
+          "src": "/images/about/open-day-2023.jpg",
+          "alt": {
+            "pt": "Foto de grupo com os participantes do workshop no Open Day da Apple Developer Academy",
+            "en": "Group photo with the workshop participants at the Apple Developer Academy Open Day"
+          }
+        },
+        {
+          "src": "/images/about/open-day-2023-equipe.jpg",
+          "alt": {
+            "pt": "Rinaldo e colegas da Academy com a camiseta do Open Day",
+            "en": "Rinaldo and Academy colleagues wearing Open Day shirts"
+          }
+        }
+      ],
+      "link": ""
+    }
+  ],
+  "education": [
+    {
+      "org": "UFPE",
+      "course": {
+        "pt": "Bacharelado em Ciência da Computação",
+        "en": "BSc in Computer Science"
+      },
+      "period": {
+        "pt": "2023 – 2027 (previsto)",
+        "en": "2023 – 2027 (expected)"
+      }
+    },
+    {
+      "org": "UFPE",
+      "course": {
+        "pt": "Bacharelado em Engenharia de Produção",
+        "en": "BSc in Production Engineering"
+      },
+      "period": {
+        "pt": "2020 – 2023 (interrompido)",
+        "en": "2020 – 2023 (discontinued)"
+      }
+    },
+    {
+      "org": "Saint Michael's Regional High, Bell Island, Canadá",
+      "course": {
+        "pt": "Intercâmbio no ensino médio, Programa Ganhe o Mundo",
+        "en": "High school exchange, Ganhe o Mundo program"
+      },
+      "period": {
+        "pt": "",
+        "en": ""
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "name": "App Development with Swift Certified User",
+      "org": "Apple"
+    },
+    {
+      "name": "Formação Swift & iOS Experience",
+      "org": "Digital Innovation One"
+    },
+    {
+      "name": "Scrum: Planejamento e Gestão Ágil de Projetos",
+      "org": "Unieducar"
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "pt": "Jogos",
+        "en": "Games"
+      },
+      "items": [
+        "Unity",
+        "C#",
+        "SpriteKit",
+        "Gameplay",
+        "UI",
+        {
+          "pt": "Animação e IK",
+          "en": "Animation and IK"
+        },
+        {
+          "pt": "Otimização mobile",
+          "en": "Mobile optimization"
+        },
+        {
+          "pt": "Acessibilidade em jogos",
+          "en": "Game accessibility"
+        }
+      ]
+    },
+    {
+      "group": {
+        "pt": "Linguagens e Apple",
+        "en": "Languages and Apple"
+      },
+      "items": [
+        "Swift",
+        "SwiftUI",
+        "UIKit",
+        "C",
+        "Python",
+        "App Store Connect"
+      ]
+    },
+    {
+      "group": {
+        "pt": "Arte e design",
+        "en": "Art and design"
+      },
+      "items": [
+        "Figma",
+        "Aseprite",
+        "Piskel",
+        "Lightroom",
+        "Canva",
+        "Pixel art"
+      ]
+    },
+    {
+      "group": {
+        "pt": "Processo",
+        "en": "Process"
+      },
+      "items": [
+        "Git",
+        "GitHub",
+        "Notion",
+        "Trello",
+        "Scrum"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "pt": "Português",
+        "en": "Portuguese"
+      },
+      "level": {
+        "pt": "Nativo",
+        "en": "Native"
+      }
+    },
+    {
+      "name": {
+        "pt": "Inglês",
+        "en": "English"
+      },
+      "level": {
+        "pt": "Avançado",
+        "en": "Advanced"
+      }
+    }
+  ],
+  "teaser": {
+    "title": {
+      "pt": "Prazer, Rinaldo",
+      "en": "Nice to meet you, I'm Rinaldo"
+    },
+    "text": {
+      "pt": "Troquei a Engenharia de Produção pela Ciência da Computação, passei pela Apple Developer Academy e fiz quase dois anos de Unity no El Hero. Na página Sobre está a minha trajetória completa: formação, experiência, palestras e o que colegas dizem sobre trabalhar comigo.",
+      "en": "I left Production Engineering for Computer Science, went through the Apple Developer Academy and spent nearly two years in Unity on El Hero. The About page has the full story: education, experience, talks and what colleagues say about working with me."
+    },
+    "facts": [
+      {
+        "label": {
+          "pt": "Formação",
+          "en": "Education"
+        },
+        "value": {
+          "pt": "Ciência da Computação, UFPE",
+          "en": "Computer Science, UFPE"
+        }
+      },
+      {
+        "label": {
+          "pt": "Experiência",
+          "en": "Experience"
+        },
+        "value": {
+          "pt": "Mais de 2 anos em desenvolvimento de jogos",
+          "en": "2+ years in game development"
+        }
+      }
+    ]
+  }
+}

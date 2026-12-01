@@ -1,0 +1,97 @@
+{
+  "id": "the-treasure-hunt",
+  "order": 51,
+  "featured": false,
+  "draft": false,
+  "category": "jam",
+  "title": "The Treasure Hunt",
+  "tagline": {
+    "pt": "Você não controla o jogador, controla o mundo",
+    "en": "You don't control the player, you control the world"
+  },
+  "summary": {
+    "pt": "Puzzle point-and-click feito sozinho em menos de uma semana para a DDJAM, edição de Carnaval: você mexe no cenário da ilha para guiar o explorador até sete tesouros e sete finais.",
+    "en": "A point-and-click puzzle made solo in under a week for DDJAM's Carnival edition: you move pieces of the island to guide the explorer to seven treasures and seven endings."
+  },
+  "jam": {
+    "name": "DDJAM, Edição de Carnaval",
+    "theme": {
+      "pt": "",
+      "en": ""
+    },
+    "duration": {
+      "pt": "Menos de uma semana",
+      "en": "Under a week"
+    },
+    "result": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  "overview": {
+    "pt": [
+      "The Treasure Hunt é um puzzle point-and-click que fiz sozinho, da programação à arte, em menos de uma semana para a DDJAM, edição de Carnaval, em fevereiro de 2024.",
+      "A virada é que você não controla o personagem: um explorador náufrago está numa ilha, e é o mundo à volta dele que você manipula. Clicando e arrastando elementos do cenário, você abre caminhos, improvisa pontes e descobre objetos escondidos. Cada tesouro leva a um dos sete finais do jogo."
+    ],
+    "en": [
+      "The Treasure Hunt is a point-and-click puzzle I made on my own, from code to art, in under a week for DDJAM's Carnival edition in February 2024.",
+      "The twist is that you don't control the character: a castaway explorer is stuck on an island, and you manipulate the world around him instead. By clicking and dragging pieces of the scenery, you open paths, build makeshift bridges and find hidden objects. Each treasure leads to one of the game's seven endings."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Programação",
+      "Arte em pixel art",
+      "Design dos puzzles e dos sete finais"
+    ],
+    "en": [
+      "Programming",
+      "Pixel art",
+      "Puzzle design and the seven endings"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor solo",
+    "en": "Solo developer"
+  },
+  "period": "2024",
+  "status": "jam",
+  "platforms": [
+    "Web"
+  ],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [
+    "2D",
+    "Puzzle",
+    "Point-and-click"
+  ],
+  "metrics": [],
+  "cover": "/images/projects/the-treasure-hunt/cover.jpg",
+  "icon": "/images/projects/the-treasure-hunt/icon.png",
+  "gallery": [
+    {
+      "src": "/images/projects/the-treasure-hunt/ilha.jpg",
+      "alt": {
+        "pt": "O explorador numa ilha pequena com um coqueiro e um pelicano, no mar azul",
+        "en": "The explorer on a small island with a palm tree and a pelican, in a blue sea"
+      },
+      "caption": {
+        "pt": "O explorador náufrago e a ilha",
+        "en": "The castaway explorer and the island"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "itch",
+      "url": "https://rinaldosbj.itch.io/the-treasure-hunt",
+      "label": {
+        "pt": "Jogar no navegador (itch.io)",
+        "en": "Play in the browser (itch.io)"
+      }
+    }
+  ]
+}

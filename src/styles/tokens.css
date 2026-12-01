@@ -1,0 +1,86 @@
+/*
+  Layout: hero assimétrico (texto à esquerda, projeto em destaque inclinável à direita)
+  numa coluna de 1200px; tudo alinhado à esquerda; seções separadas por espaço e linhas finas.
+
+  Cores e fontes do site. Para mudar a identidade, edite só este arquivo.
+*/
+:root {
+  --bg: #eceef0;          /* névoa: fundo da página */
+  --surface: #f6f7f8;     /* painéis e faixas */
+  --surface-2: #e2e5e9;   /* chips, código inline, capas sem imagem */
+  --ink: #16191d;         /* texto principal */
+  --muted: #59616b;       /* texto secundário */
+  --line: #ced3d9;        /* linhas finas */
+  --accent: #3f5f7d;      /* aço: foco, status, detalhes */
+  --danger: #9b2c2c;
+
+  /* Fase gerada nas capas sem imagem */
+  --tile: #cdd3da;
+  --tile-top: #b5bec8;
+  --coin: #3f5f7d;
+  --grid: rgba(22, 25, 29, 0.07);
+
+  --glare: rgba(255, 255, 255, 0.26);
+  --shadow: 0 40px 70px -40px rgba(22, 25, 29, 0.45), 0 2px 6px rgba(22, 25, 29, 0.06);
+  --code-bg: #1c2026;
+  --code-fg: #e3e7eb;
+
+  --font: "Archivo Variable", "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-code: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Escala tipográfica (razão 1.25) */
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5625rem;
+  --step-3: clamp(1.75rem, 1.35rem + 1.5vw, 2.4rem);
+  --step-4: clamp(2.25rem, 1.6rem + 2.8vw, 3.6rem);
+  --step-5: clamp(3rem, 1.4rem + 6.6vw, 6.4rem);
+
+  --radius-panel: 14px;
+  --radius-media: 10px;
+  --radius-control: 8px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121518;
+    --surface: #181c20;
+    --surface-2: #22272d;
+    --ink: #e7eaed;
+    --muted: #9aa3ad;
+    --line: #2c3238;
+    --accent: #a3bbd1;
+    --danger: #f0a3a3;
+    --tile: #242a30;
+    --tile-top: #343c45;
+    --coin: #a3bbd1;
+    --grid: rgba(231, 234, 237, 0.06);
+    --glare: rgba(255, 255, 255, 0.08);
+    --shadow: 0 40px 70px -40px rgba(0, 0, 0, 0.8), 0 2px 6px rgba(0, 0, 0, 0.3);
+    --code-bg: #0c0e11;
+    --code-fg: #d9dee3;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #121518;
+  --surface: #181c20;
+  --surface-2: #22272d;
+  --ink: #e7eaed;
+  --muted: #9aa3ad;
+  --line: #2c3238;
+  --accent: #a3bbd1;
+  --danger: #f0a3a3;
+  --tile: #242a30;
+  --tile-top: #343c45;
+  --coin: #a3bbd1;
+  --grid: rgba(231, 234, 237, 0.06);
+  --glare: rgba(255, 255, 255, 0.08);
+  --shadow: 0 40px 70px -40px rgba(0, 0, 0, 0.8), 0 2px 6px rgba(0, 0, 0, 0.3);
+  --code-bg: #0c0e11;
+  --code-fg: #d9dee3;
+  color-scheme: dark;
+}

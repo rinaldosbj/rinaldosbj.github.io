@@ -1,0 +1,69 @@
+{
+  "id": "__ID__",
+  "order": 50,
+  "featured": false,
+  "draft": true,
+  "category": "jam",
+  "title": "__TITLE__",
+  "tagline": {
+    "pt": "",
+    "en": ""
+  },
+  "summary": {
+    "pt": "",
+    "en": ""
+  },
+  "jam": {
+    "name": "",
+    "theme": {
+      "pt": "",
+      "en": ""
+    },
+    "duration": "48h",
+    "result": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  "overview": {
+    "pt": [
+      ""
+    ],
+    "en": [
+      ""
+    ]
+  },
+  "contributions": {
+    "pt": [
+      ""
+    ],
+    "en": [
+      ""
+    ]
+  },
+  "role": {
+    "pt": "",
+    "en": ""
+  },
+  "period": "",
+  "status": "jam",
+  "platforms": [],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [],
+  "cover": "/images/projects/__ID__/cover.jpg",
+  "icon": "",
+  "gallery": [],
+  "links": [
+    {
+      "type": "itch",
+      "url": ""
+    },
+    {
+      "type": "github",
+      "url": ""
+    }
+  ]
+}

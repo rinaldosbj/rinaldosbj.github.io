@@ -1,0 +1,240 @@
+{
+  "id": "cris-e-bento",
+  "order": 2,
+  "featured": true,
+  "draft": false,
+  "title": "Cris e Bento",
+  "tagline": {
+    "pt": "Em Busca do Coração do Brasil",
+    "en": "In Search of the Heart of Brazil"
+  },
+  "summary": {
+    "pt": "Jogo 2D cooperativo sobre cultura brasileira para alunos do 4º e 5º ano. Fiz a programação, o game design e a arte. 1º lugar na Pré-Incubação do Porto Digital e Startup de Impacto no Web Summit Rio 2026.",
+    "en": "A 2D co-op game about Brazilian culture for 4th and 5th graders. I handled programming, game design and art. 1st place at Porto Digital Pre-Incubation and Impact Startup at Web Summit Rio 2026."
+  },
+  "overview": {
+    "pt": [
+      "Cris e Bento: Em Busca do Coração do Brasil é um jogo 2D cooperativo que une entretenimento, cultura brasileira e um pouco de educação, pensado para alunos do 4º e 5º ano do ensino fundamental. Os jogadores precisam unir os 7 fragmentos perdidos e restaurar o coração do Brasil, e cada fase representa uma região do país, com sua fauna, flora e folclore.",
+      "Os personagens vêm da própria equipe: Cris, de Crislayne, bióloga e responsável por marketing e conteúdo, e Bento, de Rinaldo da Silva Bento Júnior. Na história, Cris representa a natureza e a tradição, e Bento, a tecnologia e a engenharia. No projeto, eu cuido da programação, do game design e da arte.",
+      "O jogo nasceu no Campus Mobile e ficou entre os finalistas da 14ª edição. Depois, ficou em 1º lugar na Pré-Incubação 2026.1 do Porto Digital, foi pré-incubado pelo parque.tec e expôs no Web Summit Rio 2026, onde recebeu o selo de Startup de Impacto."
+    ],
+    "en": [
+      "Cris e Bento: In Search of the Heart of Brazil is a 2D co-op game that blends entertainment, Brazilian culture and a bit of education, made for 4th and 5th graders. Players must reunite the 7 lost fragments and restore the heart of Brazil, and each level represents a region of the country, with its wildlife, plants and folklore.",
+      "The characters come from the team itself: Cris from Crislayne, a biologist who leads marketing and content, and Bento from Rinaldo da Silva Bento Júnior. In the story, Cris stands for nature and tradition, and Bento for technology and engineering. On the project, I handle programming, game design and art.",
+      "The game started at Campus Mobile and was a finalist in its 14th edition. It then took 1st place in Porto Digital's 2026.1 Pre-Incubation, was pre-incubated by parque.tec and exhibited at Web Summit Rio 2026, where it received the Impact Startup seal."
+    ]
+  },
+  "sections": [
+    {
+      "title": {
+        "pt": "O problema",
+        "en": "The problem"
+      },
+      "body": {
+        "pt": [
+          "A indústria de jogos cresce no Brasil, mas poucos títulos nacionais são feitos em grande escala, e quase tudo o que as crianças jogam vem de fora. Na escola, a cultura brasileira costuma aparecer de forma superficial. Cris e Bento apresenta a diversidade do país de forma orgânica, por meio de narrativa, exploração e puzzles colaborativos."
+        ],
+        "en": [
+          "Brazil's game industry is growing, but few local titles are made at scale, and almost everything kids play comes from abroad. At school, Brazilian culture is often covered only on the surface. Cris e Bento introduces the country's diversity naturally, through story, exploration and cooperative puzzles."
+        ]
+      }
+    },
+    {
+      "title": {
+        "pt": "Como se joga",
+        "en": "How it plays"
+      },
+      "body": {
+        "pt": [
+          "Cris é curiosa e ágil e interage com animais, plantas e artefatos antigos. Bento é engenhoso: constrói pontes, conserta máquinas e resolve quebra-cabeças mecânicos. As fases foram desenhadas para que um dependa do outro, com desafios que só se resolvem com colaboração real entre os jogadores.",
+          "A demo roda direto no navegador, no computador ou no celular, sem precisar baixar nada."
+        ],
+        "en": [
+          "Cris is curious and agile and can interact with animals, plants and ancient artifacts. Bento is inventive: he builds bridges, fixes machines and solves mechanical puzzles. Levels are designed so each player depends on the other, with challenges that only real teamwork can solve.",
+          "The demo runs right in the browser, on desktop or mobile, with nothing to download."
+        ]
+      }
+    },
+    {
+      "title": {
+        "pt": "O que o jogo ensina",
+        "en": "What it teaches"
+      },
+      "body": {
+        "pt": [
+          "Fauna, flora, biomas e folclore brasileiro, além de leitura, pelos diálogos, e colaboração, pelas mecânicas cooperativas. A proposta segue as competências gerais da BNCC, como repertório cultural, pensamento crítico, comunicação e responsabilidade."
+        ],
+        "en": [
+          "Brazilian wildlife, plants, biomes and folklore, plus reading through dialogue and teamwork through co-op mechanics. It follows the general competencies of Brazil's national curriculum (BNCC), such as cultural repertoire, critical thinking, communication and responsibility."
+        ]
+      }
+    }
+  ],
+  "contributions": {
+    "pt": [
+      "Programação do jogo em Unity e C#",
+      "Game design das fases e dos puzzles cooperativos",
+      "Arte do jogo, dos personagens à interface",
+      "Interface pensada para crianças do ensino fundamental",
+      "Versão para navegador e otimização para celular",
+      "Apresentação do projeto em bancas, eventos e programas de inovação"
+    ],
+    "en": [
+      "Game programming in Unity and C#",
+      "Level and co-op puzzle design",
+      "Game art, from characters to UI",
+      "UI designed for elementary school kids",
+      "Browser build and mobile optimization",
+      "Pitching the project to panels, events and innovation programs"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor, game designer e artista",
+    "en": "Developer, game designer and artist"
+  },
+  "studio": "",
+  "period": "2025 – 2026",
+  "status": "in-development",
+  "platforms": [
+    "Web",
+    "Mobile"
+  ],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [
+    "2D",
+    {
+      "pt": "Plataforma",
+      "en": "Platformer"
+    },
+    "Co-op",
+    "Puzzle",
+    {
+      "pt": "Educativo",
+      "en": "Educational"
+    }
+  ],
+  "metrics": [],
+  "cover": "/images/projects/cris-e-bento/banner.jpg",
+  "icon": "/images/projects/cris-e-bento/icon.png",
+  "transition": "leaves",
+  "coverFocus": "50% 53%",
+  "awardsTitle": {
+    "pt": "Prêmios e incubações",
+    "en": "Awards and incubation programs"
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/cris-e-bento/tela-inicial.jpg",
+      "alt": {
+        "pt": "Tela inicial do Cris e Bento, com os botões Jogar e Configurações sobre um rio ilustrado",
+        "en": "Cris e Bento title screen, with Play and Settings buttons over an illustrated river"
+      },
+      "caption": {
+        "pt": "Tela inicial",
+        "en": "Title screen"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/dialogo-floresta.jpg",
+      "alt": {
+        "pt": "Cris pergunta a Bento se ele está bem, em uma floresta em pixel art com araras e um mico-leão",
+        "en": "Cris asks Bento if he is okay, in a pixel-art forest with macaws and a tamarin"
+      },
+      "caption": {
+        "pt": "Diálogo na floresta",
+        "en": "Dialogue in the forest"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/skins.jpg",
+      "alt": {
+        "pt": "Tela de skins com Raízes do Brasil selecionada e outras bloqueadas, como Observadores de Aves e Força do Sertão",
+        "en": "Skins screen with Raízes do Brasil selected and others locked, such as Bird Watchers and Strength of the Sertão"
+      },
+      "caption": {
+        "pt": "Skins que se desbloqueiam explorando, como ver todas as aves do jogo",
+        "en": "Skins unlocked by exploring, like spotting every bird in the game"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/playtest.jpg",
+      "alt": {
+        "pt": "Duas pessoas jogando o Cris e Bento juntas em um celular",
+        "en": "Two people playing Cris e Bento together on a phone"
+      },
+      "caption": {
+        "pt": "Playtest do Cris e Bento no celular",
+        "en": "Playtesting Cris e Bento on a phone"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/crianca-jogando.jpg",
+      "alt": {
+        "pt": "Mãos de uma criança jogando o Cris e Bento no celular",
+        "en": "A child's hands playing Cris e Bento on a phone"
+      },
+      "caption": {
+        "pt": "Uma criança jogando a demo no celular",
+        "en": "A kid playing the demo on a phone"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/apresentacao-escola.jpg",
+      "alt": {
+        "pt": "Rinaldo e Crislayne apresentando a tela de skins do Cris e Bento para uma turma em sala de aula",
+        "en": "Rinaldo and Crislayne showing the Cris e Bento skins screen to a class"
+      },
+      "caption": {
+        "pt": "Apresentação em uma escola, com a equipe vestida como Cris e Bento",
+        "en": "Presenting at a school, with the team dressed as Cris and Bento"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/testadores-universidade.jpg",
+      "alt": {
+        "pt": "Rinaldo, de boné amarelo, fixando o cartaz \"Procuram-se testadores\" do Cris e Bento em um mural",
+        "en": "Rinaldo, in a yellow cap, pinning a Cris e Bento \"Playtesters wanted\" poster to a board"
+      },
+      "caption": {
+        "pt": "Recrutando testadores na universidade",
+        "en": "Recruiting playtesters at the university"
+      }
+    },
+    {
+      "src": "/images/projects/cris-e-bento/apresentacao-prefeitura-recife.jpg",
+      "alt": {
+        "pt": "Rinaldo apresentando o Cris e Bento, com telas do jogo projetadas atrás dele",
+        "en": "Rinaldo presenting Cris e Bento, with screens from the game projected behind him"
+      },
+      "caption": {
+        "pt": "Apresentação do Cris e Bento na Prefeitura do Recife, janeiro de 2026",
+        "en": "Presenting Cris e Bento at Recife City Hall, January 2026"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "itch",
+      "url": "https://rinaldosbj.itch.io/cris-e-bento-demo",
+      "label": {
+        "pt": "Jogar a demo no itch.io",
+        "en": "Play the demo on itch.io"
+      }
+    },
+    {
+      "type": "website",
+      "url": ""
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/cris_e_bento/"
+    },
+    {
+      "type": "github",
+      "url": ""
+    }
+  ]
+}

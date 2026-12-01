@@ -1,0 +1,210 @@
+{
+  "id": "el-hero",
+  "order": 1,
+  "featured": true,
+  "draft": false,
+  "title": "El Hero",
+  "tagline": {
+    "pt": "Todo herói merece ganhar",
+    "en": "Every hero deserves to win"
+  },
+  "summary": {
+    "pt": "Battle royale mobile da Moonite Games, o primeiro 100% brasileiro, que chegou ao 1º lugar na App Store e no Google Play e passou de 1 milhão de downloads. Implementei todos os veículos do jogo, as animações do multiplayer e a mecânica de reviver o colega em partidas de times.",
+    "en": "Moonite Games' mobile battle royale, the first one made entirely in Brazil, which reached #1 on the App Store and Google Play and passed 1 million downloads. I built every vehicle in the game, the multiplayer animation system and the teammate revive mechanic for team matches."
+  },
+  "overview": {
+    "pt": [
+      "El Hero é um jogo de ação e aventura do gênero battle royale para celulares, desenvolvido e publicado pela Moonite Games, e o primeiro battle royale 100% brasileiro. A cultura brasileira aparece nos mapas, nos veículos e nas skins. O jogo chegou ao 1º lugar na App Store e no Google Play, passou de 1 milhão de downloads e reunia centenas de milhares de jogadores online.",
+      "Trabalhei no jogo por quase dois anos como desenvolvedor Unity 3D na Moonite. Fui o responsável por todos os veículos, pelo sistema de animações do multiplayer e pela vida dos jogadores, com a mecânica de reviver o colega nas partidas de times. Também fiz HUDs de personagem customizáveis e cuidei da manutenção, da escalabilidade e da performance do código, sempre mantendo a compatibilidade entre cliente e servidor no multiplayer.",
+      "O projeto foi pausado em dezembro de 2025."
+    ],
+    "en": [
+      "El Hero is a battle royale action-adventure game for mobile, developed and published by Moonite Games, and the first battle royale made entirely in Brazil. Brazilian culture shows up in its maps, vehicles and skins. The game reached #1 on the App Store and Google Play, passed 1 million downloads and drew hundreds of thousands of players online.",
+      "I worked on it for nearly two years as a Unity 3D developer at Moonite. I owned every vehicle in the game, the multiplayer animation system and player health, including the teammate revive mechanic in team matches. I also built customizable character HUDs and worked on code maintenance, scalability and performance, keeping client and server compatible in multiplayer.",
+      "The project was paused in December 2025."
+    ]
+  },
+  "sections": [
+    {
+      "title": {
+        "pt": "Veículos",
+        "en": "Vehicles"
+      },
+      "body": {
+        "pt": [
+          "Implementei todas as mecânicas de veículos do jogo. Comecei pela bike: todas as animações do personagem, incluindo o grau, feitas com cinemática inversa (IK) e com o corpo seguindo pontos da bike durante as manobras.",
+          "Depois veio o carro: as mecânicas do carro, a implementação no multiplayer com o servidor, a vida útil e a explosão, as animações de fora e de dentro do carro e as skins. Tudo o que envolve veículos no El Hero passou por mim."
+        ],
+        "en": [
+          "I built every vehicle mechanic in the game. I started with the bike: all of the character's animations, including the wheelie (the \"grau\"), driven by inverse kinematics (IK), with the body following points on the bike through every trick.",
+          "Then came the car: its core mechanics, server-side multiplayer implementation, health and explosion, animations outside and inside the car, and skins. Everything involving vehicles in El Hero went through me."
+        ]
+      }
+    },
+    {
+      "title": {
+        "pt": "Multiplayer e partidas em equipe",
+        "en": "Multiplayer and team matches"
+      },
+      "body": {
+        "pt": [
+          "Fiz todo o sistema de animações do multiplayer, para que os movimentos de cada jogador apareçam para os outros na partida. Também implementei a vida dos jogadores e a dinâmica de reviver: nas partidas de times, quem é derrubado rasteja enquanto a vida se esgota, e um colega pode levantá-lo antes que ele seja eliminado."
+        ],
+        "en": [
+          "I built the whole multiplayer animation system, so every player's movements show up for everyone else in the match. I also implemented player health and the revive loop: in team matches, a downed player crawls while their health drains, and a teammate can bring them back before they're eliminated."
+        ]
+      }
+    }
+  ],
+  "contributions": {
+    "pt": [
+      "Todos os veículos do jogo: bike e carro",
+      "Animações da bike e do grau com IK",
+      "Carro no multiplayer, do lado do servidor",
+      "Vida útil e explosão do carro",
+      "Animações de dentro e de fora do carro e skins",
+      "Sistema de animações do multiplayer",
+      "Vida dos jogadores e mecânica de reviver em equipe",
+      "HUDs de personagem customizáveis",
+      "Manutenção, escalabilidade e performance do código",
+      "Otimização de desempenho para celulares"
+    ],
+    "en": [
+      "Every vehicle in the game: bike and car",
+      "Bike and wheelie animations with IK",
+      "Server-side multiplayer car",
+      "Car health and explosion",
+      "In-car and exterior animations and skins",
+      "Multiplayer animation system",
+      "Player health and team revive mechanic",
+      "Customizable character HUDs",
+      "Code maintenance, scalability and performance",
+      "Performance optimization for mobile"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor de jogos 3D",
+    "en": "3D game developer"
+  },
+  "studio": "Moonite Games",
+  "period": "2024 – 2025",
+  "status": "released",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "stack": [
+    "Unity",
+    "C#"
+  ],
+  "tags": [
+    "3D",
+    "Mobile",
+    "Multiplayer",
+    {
+      "pt": "Veículos",
+      "en": "Vehicles"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "#1",
+      "label": {
+        "pt": "na App Store e no Google Play",
+        "en": "on the App Store and Google Play"
+      }
+    },
+    {
+      "value": "1M+",
+      "label": {
+        "pt": "downloads",
+        "en": "downloads"
+      }
+    }
+  ],
+  "cover": "/images/projects/el-hero/cover.jpg",
+  "icon": "/images/projects/el-hero/icon.png",
+  "transition": "grau",
+  "coverFocus": "35% 50%",
+  "gallery": [
+    {
+      "src": "/images/projects/el-hero/grau-bike.mp4",
+      "poster": "/images/projects/el-hero/grau-bike.jpg",
+      "alt": {
+        "pt": "Personagem dando grau na bike em uma cena de teste",
+        "en": "Character doing a wheelie on the bike in a test scene"
+      },
+      "caption": {
+        "pt": "Grau na bike, com animação em IK (cena de teste)",
+        "en": "Bike wheelie with IK-driven animation (test scene)"
+      }
+    },
+    {
+      "src": "/images/projects/el-hero/caido-reviver.mp4",
+      "poster": "/images/projects/el-hero/caido-reviver.jpg",
+      "alt": {
+        "pt": "Jogador derrubado rastejando enquanto a barra de vida se esgota",
+        "en": "A downed player crawling as their health bar drains"
+      },
+      "caption": {
+        "pt": "Jogador derrubado, rastejando à espera de um colega para reviver",
+        "en": "A downed player crawling while waiting for a teammate revive"
+      }
+    },
+    {
+      "src": "/images/projects/el-hero/chama-no-grau.jpg",
+      "alt": {
+        "pt": "Arte \"Chama no Grau\" com um personagem dando grau em uma bike azul",
+        "en": "\"Chama no Grau\" art showing a character doing a wheelie on a blue bike"
+      },
+      "caption": {
+        "pt": "Arte de divulgação \"Chama no Grau\"",
+        "en": "\"Chama no Grau\" promo art"
+      }
+    },
+    {
+      "src": "/images/projects/el-hero/estande-bgs.jpg",
+      "alt": {
+        "pt": "Estande do El Hero na Brasil Game Show 2024, com o logo iluminado no alto e muita gente em volta",
+        "en": "The El Hero booth at Brasil Game Show 2024, with the lit-up logo on top and a crowd around it"
+      },
+      "caption": {
+        "pt": "Estande do El Hero na Brasil Game Show (BGS) 2024",
+        "en": "The El Hero booth at Brasil Game Show (BGS) 2024"
+      }
+    },
+    {
+      "src": "/images/projects/el-hero/equipe-moonite.jpg",
+      "alt": {
+        "pt": "Selfie de Rinaldo com a equipe da Moonite Games à noite",
+        "en": "Rinaldo's selfie with the Moonite Games team at night"
+      },
+      "caption": {
+        "pt": "Com a equipe da Moonite Games",
+        "en": "With the Moonite Games team"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "website",
+      "url": ""
+    },
+    {
+      "type": "appstore",
+      "url": ""
+    },
+    {
+      "type": "playstore",
+      "url": ""
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/el_herogg/"
+    },
+    {
+      "type": "video",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "moodly",
+  "draft": false,
+  "order": 99,
+  "date": "2023-07-23",
+  "title": {
+    "pt": "Moodly: como um aplicativo de produtividade pode ajudar na autorreflexão",
+    "en": "Moodly: how a productivity app can help with self-reflection"
+  },
+  "excerpt": {
+    "pt": "Um planner para Mac que acompanha como os seus sentimentos mudam a sua relação com o trabalho. Feito em equipe na Apple Developer Academy.",
+    "en": "A Mac planner that tracks how your feelings change your relationship with work. Built as a team at the Apple Developer Academy."
+  },
+  "tags": [
+    "macOS",
+    {
+      "pt": "Produtividade",
+      "en": "Productivity"
+    },
+    "Apple Developer Academy"
+  ],
+  "project": "",
+  "cover": "/images/posts/moodly/capa.jpg",
+  "coverFocus": "28% 50%",
+  "original": {
+    "site": "Medium",
+    "url": "https://medium.com/appledeveloperacademy-ufpe/moodly-como-um-aplicativo-de-produtividade-pode-ajudar-na-autorreflex%C3%A3o-f2a4cd0ac33c"
+  }
+}

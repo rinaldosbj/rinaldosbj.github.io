@@ -1,0 +1,116 @@
+{
+  "id": "wave-pong",
+  "order": 4,
+  "featured": false,
+  "draft": false,
+  "category": "main",
+  "title": "Wave Pong",
+  "tagline": {
+    "pt": "Ouça, rebata, sinta",
+    "en": "Listen, hit, feel it"
+  },
+  "summary": {
+    "pt": "Pong retrowave que pessoas cegas e com baixa visão podem jogar: a bola é guiada pelo som e cada rebatida vibra. Feito na Apple Developer Academy e publicado na App Store.",
+    "en": "A retrowave Pong that blind and low-vision players can play: sound guides you to the ball and every hit vibrates. Built at the Apple Developer Academy and published on the App Store."
+  },
+  "overview": {
+    "pt": [
+      "Wave Pong é o pong clássico com estética retrowave e algumas viradas: a posição da bola chega pelo som, em ondas sonoras nos fones de ouvido, e cada rebatida vibra no aparelho. A cada ponto a dificuldade sobe, até que uma grande onda esconde a bola da tela e o jogo passa a depender da audição e do tato.",
+      "O jogo foi pensado para que pessoas cegas ou com baixa visão possam jogar, e nasceu de muita pesquisa e de visitas ao Instituto dos Cegos. Quem enxerga também joga, testando a própria audição e o ritmo, guiado pela música. A interface inteira também é narrada, então dá para jogar até de olhos fechados, e um onboarding explica os controles.",
+      "Fizemos o Wave Pong em uma equipe de cinco pessoas (os Besourinhos), no desafio de jogos do primeiro ano da Apple Developer Academy, na UFPE: criar um jogo do zero em SwiftUI e publicá-lo na App Store em poucas semanas. Ele foi publicado para iPhone, iPad, Mac e Apple Vision, em português e inglês, com a versão 2.1.1 trazendo novas fases, um onboarding interativo e Game Center. Em outubro de 2023, levamos o jogo à Mostra de Jogos do Rec'n'Play, onde muita gente jogou de olhos vendados."
+    ],
+    "en": [
+      "Wave Pong is classic Pong with a retrowave look and a few twists: the ball's position comes through sound waves in your headphones, and every hit vibrates the device. Each point raises the difficulty, until a huge wave hides the ball and the game relies on hearing and touch.",
+      "It was designed so blind and low-vision players can play, and it came out of a lot of research and visits to the Instituto dos Cegos (Institute for the Blind). Sighted players can play too, testing their hearing and rhythm, guided by the music. The whole interface is narrated too, so you can play with your eyes closed, and an onboarding explains the controls.",
+      "We built Wave Pong as a five-person team (the Besourinhos) during the first-year games challenge at the Apple Developer Academy, UFPE: make a game from scratch in SwiftUI and ship it to the App Store in a few weeks. It was released for iPhone, iPad, Mac and Apple Vision, in Portuguese and English, and version 2.1.1 added new levels, an interactive onboarding and Game Center. In October 2023 we brought it to the Rec'n'Play games showcase, where many people played it blindfolded."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Desenvolvimento do jogo em SwiftUI e SpriteKit",
+      "Som espacial e vibração como guias da jogabilidade",
+      "Pesquisa e visitas ao Instituto dos Cegos",
+      "Publicação e atualizações na App Store"
+    ],
+    "en": [
+      "Game development in SwiftUI and SpriteKit",
+      "Spatial audio and haptics as gameplay guides",
+      "Research and visits to the Institute for the Blind",
+      "App Store release and updates"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor iOS",
+    "en": "iOS developer"
+  },
+  "period": "2022 – 2023",
+  "status": "released",
+  "platforms": [
+    "iOS",
+    "iPadOS",
+    "macOS",
+    "visionOS"
+  ],
+  "stack": [
+    "Swift",
+    "SwiftUI",
+    "SpriteKit"
+  ],
+  "tags": [
+    "2D",
+    {
+      "pt": "Acessibilidade",
+      "en": "Accessibility"
+    },
+    {
+      "pt": "Áudio",
+      "en": "Audio"
+    },
+    "Arcade"
+  ],
+  "metrics": [],
+  "cover": "/images/projects/wave-pong/cover.jpg",
+  "icon": "/images/projects/wave-pong/icon.png",
+  "gallery": [
+    {
+      "src": "/images/projects/wave-pong/recnplay-jogador-2.jpg",
+      "alt": {
+        "pt": "Jogador de olhos vendados e com fones de ouvido jogando Wave Pong no celular",
+        "en": "A blindfolded player with headphones playing Wave Pong on a phone"
+      },
+      "caption": {
+        "pt": "Jogando de olhos vendados na Mostra de Jogos do Rec'n'Play 2023",
+        "en": "Playing blindfolded at the Rec'n'Play 2023 games showcase"
+      }
+    },
+    {
+      "src": "/images/projects/wave-pong/recnplay-jogador-1.jpg",
+      "alt": {
+        "pt": "Outra jogadora de olhos vendados testando o Wave Pong",
+        "en": "Another blindfolded player trying Wave Pong"
+      },
+      "caption": {
+        "pt": "Só pelo som e pela vibração",
+        "en": "Guided only by sound and vibration"
+      }
+    },
+    {
+      "src": "/images/projects/wave-pong/equipe.jpg",
+      "alt": {
+        "pt": "Quatro integrantes da equipe do Wave Pong, sorrindo e segurando celulares, na Apple Developer Academy da UFPE",
+        "en": "Four members of the Wave Pong team, smiling and holding phones, at the Apple Developer Academy at UFPE"
+      },
+      "caption": {
+        "pt": "Os Besourinhos na Apple Developer Academy",
+        "en": "The Besourinhos at the Apple Developer Academy"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "github",
+      "url": "https://github.com/rinaldosbj/WavePong"
+    }
+  ],
+  "transition": "wave"
+}

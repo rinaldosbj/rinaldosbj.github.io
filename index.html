@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="claude:viewport-fit-sides" content="cover" />
+    <title>Rinaldo Júnior | Desenvolvedor de jogos</title>
+    <meta name="description" content="Portfólio de Rinaldo Júnior, desenvolvedor de jogos em Unity e no ecossistema Apple." />
+    <meta property="og:title" content="Rinaldo Júnior | Game developer" />
+    <meta property="og:description" content="Game developer working in Unity and across Apple platforms. El Hero (1M+ downloads), Swift Student Challenge winner." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ECEEF0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121518" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // Aplica o tema salvo antes de desenhar a página (evita piscar).
+      try {
+        var th = localStorage.getItem('theme');
+        if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

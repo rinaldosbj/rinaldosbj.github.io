@@ -1,0 +1,10 @@
+{
+  "slug": "__ID__",
+  "draft": true,
+  "date": "__DATE__",
+  "title": { "pt": "__TITLE__", "en": "__TITLE__" },
+  "excerpt": { "pt": "", "en": "" },
+  "tags": [],
+  "project": "",
+  "cover": ""
+}

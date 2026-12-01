@@ -1,0 +1,131 @@
+{
+  "id": "an-otter-time",
+  "order": 3,
+  "featured": false,
+  "draft": false,
+  "category": "main",
+  "title": "An Otter Time",
+  "tagline": {
+    "pt": "Funções recursivas numa missão espacial",
+    "en": "Recursive functions on a space mission"
+  },
+  "summary": {
+    "pt": "Jogo educativo que ensina funções recursivas: você programa um foguete com instruções que se repetem até ele chegar à estrela. Projeto individual premiado no Swift Student Challenge 2024 da Apple.",
+    "en": "An educational game that teaches recursive functions: you program a rocket with instructions that repeat until it reaches the star. A solo project that won Apple's Swift Student Challenge 2024."
+  },
+  "overview": {
+    "pt": [
+      "An Otter Time (and Again) é um app playground que ensina o conceito de funções recursivas por meio de um jogo. É 2050 e você é o novo navegador espacial da NASA: sua missão é controlar uma nave futurista que funciona com instruções recursivas, sem deixar de agradar a Joy, a lontra astronauta que comanda a missão.",
+      "Antes da simulação, a Joy apresenta uma aula em slides: o que é uma função, como ela se torna recursiva ao chamar a si mesma e as três regras para não cair num loop infinito, que são ter um caso base, chamar a si mesma e chegar mais perto do resultado a cada chamada. Os exemplos são uma confeiteira que cobre bolos, uma cobra que persegue o próprio rabo e um novelo de lã que vai sendo enrolado.",
+      "Na simulação, você monta uma sequência de setas e aperta SIMULATE: o foguete repete essas instruções até chegar à estrela ou falhar. Os sensores do foguete não deixam que ele entre nas pedras, e é isso que vira quebra-cabeça. São quatro fases, cada uma com mais pedras no caminho.",
+      "Fiz o projeto sozinho para o Swift Student Challenge 2024, da programação em SwiftUI e SpriteKit ao roteiro e às ilustrações em pixel art, e ele foi um dos vencedores daquele ano. Mais tarde, o An Otter Time contribuiu para a criação da Zun Games, que foi finalista nacional do Campus Mobile."
+    ],
+    "en": [
+      "An Otter Time (and Again) is an app playground that teaches recursive functions through a game. It's 2050 and you're NASA's new space navigator: your job is to fly a futuristic ship that runs on recursive instructions, while keeping Joy, the astronaut otter in charge of the mission, happy.",
+      "Before the simulation, Joy gives a slide lesson: what a function is, how it becomes recursive by calling itself, and the three rules that keep it out of an infinite loop: a base case, a call to itself, and getting closer to the result with every call. The examples are a baker frosting cakes, a snake chasing its own tail and a ball of yarn being wound up.",
+      "In the simulation, you build a sequence of arrows and press SIMULATE: the rocket repeats those instructions until it reaches the star or fails. Its sensors keep it from moving into rocks, and that's where the puzzle comes from. There are four levels, each with more rocks in the way.",
+      "I built it solo for the Swift Student Challenge 2024, from the SwiftUI and SpriteKit code to the script and the pixel art, and it was one of that year's winners. Later on, An Otter Time contributed to the creation of Zun Games, a national finalist at Campus Mobile."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Jogo e aula interativa em SwiftUI e SpriteKit",
+      "Mecânica de programar o foguete com instruções que se repetem",
+      "Design das quatro fases",
+      "Roteiro e diálogos da Joy",
+      "Ilustrações em pixel art"
+    ],
+    "en": [
+      "Game and interactive lesson in SwiftUI and SpriteKit",
+      "Rocket programming mechanic built on repeating instructions",
+      "Design of the four levels",
+      "Script and dialogue for Joy",
+      "Pixel art illustrations"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor, roteirista e artista",
+    "en": "Developer, writer and artist"
+  },
+  "period": "2024",
+  "platforms": [
+    "iPadOS"
+  ],
+  "stack": [
+    "Swift",
+    "SwiftUI",
+    "SpriteKit",
+    "AVFoundation"
+  ],
+  "tags": [
+    "2D",
+    "Puzzle",
+    {
+      "pt": "Educativo",
+      "en": "Educational"
+    },
+    "Pixel art"
+  ],
+  "metrics": [],
+  "cover": "/images/projects/an-otter-time/cover.jpg",
+  "icon": "/images/projects/an-otter-time/icon.png",
+  "transition": "rocket",
+  "coverFocus": "62% 50%",
+  "gallery": [
+    {
+      "src": "/images/projects/an-otter-time/joy-dialogo.jpg",
+      "alt": {
+        "pt": "A lontra Joy, de capacete de astronauta, explica que a NASA estuda viagens intergalácticas com funções recursivas",
+        "en": "Joy the otter, in an astronaut helmet, explains that NASA is studying intergalactic travel through recursive functions"
+      },
+      "caption": {
+        "pt": "A Joy apresenta a missão",
+        "en": "Joy introduces the mission"
+      }
+    },
+    {
+      "src": "/images/projects/an-otter-time/instrucoes.jpg",
+      "alt": {
+        "pt": "Tela de instruções com setas, o foguete, a estrela de chegada e uma pedra que bloqueia o caminho",
+        "en": "Instructions screen with arrows, the rocket, the goal star and a rock blocking the way"
+      },
+      "caption": {
+        "pt": "Como jogar: monte as setas, simule e chegue à estrela",
+        "en": "How to play: line up the arrows, simulate and reach the star"
+      }
+    },
+    {
+      "src": "/images/projects/an-otter-time/slide-recursao.jpg",
+      "alt": {
+        "pt": "Ilustração em pixel art de três cobras, cada uma mordendo o próprio rabo",
+        "en": "Pixel art illustration of three snakes, each biting its own tail"
+      },
+      "caption": {
+        "pt": "Ilustração da aula: a recursão é como uma cobra que persegue o próprio rabo",
+        "en": "From the lesson: recursion is like a snake chasing its own tail"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=FNJ-XY34Hrs",
+      "label": {
+        "pt": "Vídeo do projeto",
+        "en": "Project video"
+      }
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/rinaldosbj/An-Otter-Time"
+    },
+    {
+      "type": "other",
+      "url": "https://www.wwdcscholars.com/s/E7638444-5A03-437F-B131-A73470E48044/2024",
+      "label": {
+        "pt": "Perfil no WWDC Scholars",
+        "en": "WWDC Scholars profile"
+      }
+    }
+  ]
+}

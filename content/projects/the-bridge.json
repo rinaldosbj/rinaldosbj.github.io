@@ -1,0 +1,141 @@
+{
+  "id": "the-bridge",
+  "order": 99,
+  "featured": false,
+  "draft": false,
+  "category": "main",
+  "title": "The Bridge",
+  "tagline": {
+    "pt": "A travessia",
+    "en": "Crossing over"
+  },
+  "summary": {
+    "pt": "Meu primeiro jogo independente, feito sozinho para o Swift Student Challenge 2023: um jogo de plataforma em pixel art sobre cair, recomeçar e se transformar, que depois chegou à App Store.",
+    "en": "My first indie game, made on my own for the 2023 Swift Student Challenge: a pixel art platformer about falling, starting over and changing, which later reached the App Store."
+  },
+  "overview": {
+    "pt": [
+      "The Bridge foi o meu primeiro jogo independente, desenvolvido sozinho para o Swift Student Challenge 2023, da Apple. É um jogo de plataforma 2D em pixel art, feito em SwiftUI e SpriteKit, e o seu maior valor está na história, inspirada no meu próprio recomeço, quando troquei a Engenharia de Produção pela Ciência da Computação.",
+      "Tudo começa numa caverna escura, com um personagem que tem pouco mais que a própria consciência. Ele sobe, quase chega ao topo, cai e volta para onde começou. Mas o lugar é o mesmo e ele não é: aprendeu, cresceu, e a sua energia passa a transformar o mundo à sua volta, que sai do preto e branco e ganha cor.",
+      "Depois do desafio, continuei o projeto, comecei a criar novos níveis e o publiquei na App Store como The Bridge: Crossing Over, em português e inglês. O sound design é de Helton Yan.",
+      "Em 21 de outubro de 2023, levei o jogo à Mostra de Jogos do Rec'n'Play, em parceria com a Game Jam das Minas e o JOGO_coletivo. Foi a chance de mostrar o projeto, receber feedback e conhecer outros desenvolvedores de jogos da região."
+    ],
+    "en": [
+      "The Bridge was my first indie game, developed on my own for Apple's 2023 Swift Student Challenge. It's a 2D pixel art platformer built with SwiftUI and SpriteKit, and its strength is the story, inspired by my own fresh start, when I left Production Engineering for Computer Science.",
+      "It all begins in a dark cave, with a character who has little more than his own awareness. He climbs, almost reaches the top, falls and ends up back where he started. But while the place is the same, he isn't: he has learned and grown, and his energy starts transforming the world around him, which goes from black and white to full color.",
+      "After the challenge, I kept working on it, started building new levels and released it on the App Store as The Bridge: Crossing Over, in Portuguese and English. Sound design is by Helton Yan.",
+      "On October 21, 2023, I brought it to the Rec'n'Play games showcase, in partnership with Game Jam das Minas and JOGO_coletivo. It was a chance to show the project, get feedback and meet other game developers from the region."
+    ]
+  },
+  "contributions": {
+    "pt": [
+      "Programação, sozinho",
+      "Game design e level design",
+      "História e roteiro",
+      "Arte em pixel art"
+    ],
+    "en": [
+      "Programming, solo",
+      "Game and level design",
+      "Story and script",
+      "Pixel art"
+    ]
+  },
+  "role": {
+    "pt": "Desenvolvedor solo",
+    "en": "Solo developer"
+  },
+  "period": "2023",
+  "platforms": [
+    "iOS",
+    "iPadOS"
+  ],
+  "stack": [
+    "Swift",
+    "SwiftUI",
+    "SpriteKit"
+  ],
+  "tags": [
+    "2D",
+    "Pixel art",
+    {
+      "pt": "Plataforma",
+      "en": "Platformer"
+    },
+    {
+      "pt": "Narrativa",
+      "en": "Narrative"
+    }
+  ],
+  "metrics": [],
+  "cover": "/images/projects/the-bridge/cover.jpg",
+  "icon": "/images/projects/the-bridge/icon.png",
+  "gallery": [
+    {
+      "src": "/images/projects/the-bridge/floresta-colorida.jpg",
+      "alt": {
+        "pt": "O personagem numa floresta colorida, com árvore de folhas vermelhas e uma cachoeira",
+        "en": "The character in a colorful forest, with a red-leaved tree and a waterfall"
+      },
+      "caption": {
+        "pt": "O mundo ganha cor",
+        "en": "The world gains color"
+      }
+    },
+    {
+      "src": "/images/projects/the-bridge/floresta-cinza.jpg",
+      "alt": {
+        "pt": "O personagem subindo plataformas numa floresta em tons de cinza",
+        "en": "The character climbing platforms in a grayscale forest"
+      },
+      "caption": {
+        "pt": "A subida, ainda em preto e branco",
+        "en": "The climb, still in black and white"
+      }
+    },
+    {
+      "src": "/images/projects/the-bridge/de-volta.jpg",
+      "alt": {
+        "pt": "Caixa de diálogo com o texto Está de volta onde começou, sobre a caverna escura",
+        "en": "A dialogue box reading Está de volta onde começou (Back where it started), over the dark cave"
+      },
+      "caption": {
+        "pt": "De volta ao começo",
+        "en": "Back to the start"
+      }
+    },
+    {
+      "src": "/images/projects/the-bridge/recnplay-1.jpg",
+      "alt": {
+        "pt": "Visitante jogando The Bridge num iPad na Mostra de Jogos do Rec'n'Play, com a tela de título no monitor",
+        "en": "A visitor playing The Bridge on an iPad at the Rec'n'Play games showcase, with the title screen on a monitor"
+      },
+      "caption": {
+        "pt": "Na Mostra de Jogos do Rec'n'Play 2023",
+        "en": "At the Rec'n'Play 2023 games showcase"
+      }
+    },
+    {
+      "src": "/images/projects/the-bridge/recnplay-2.jpg",
+      "alt": {
+        "pt": "Mãos segurando o iPad com uma fase do jogo numa floresta",
+        "en": "Hands holding the iPad on a forest level"
+      }
+    },
+    {
+      "src": "/images/projects/the-bridge/recnplay-3.jpg",
+      "alt": {
+        "pt": "Mesa da mostra com o jogo aberto no iPad e no notebook",
+        "en": "The showcase table with the game open on an iPad and a laptop"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "github",
+      "url": "https://github.com/rinaldosbj/TheBridge"
+    }
+  ],
+  "transition": "vignette",
+  "status": "released"
+}

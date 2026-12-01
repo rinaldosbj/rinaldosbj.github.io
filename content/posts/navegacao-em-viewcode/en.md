@@ -1,0 +1,216 @@
+This is a step-by-step tutorial for UIKit with Swift 5. Hope you enjoy it ;)
+
+<video src="/images/posts/navegacao-em-viewcode/resultado.mp4" poster="/images/posts/navegacao-em-viewcode/resultado.jpg" autoplay muted loop playsinline aria-label="In the simulator, the button and the list cells open a green screen"></video>
+
+## 1. Set up your project in Xcode
+
+With Xcode open, create a new project.
+
+![Xcode's new project window with the App template selected](/images/posts/navegacao-em-viewcode/criar-projeto.jpg)
+
+*It's going to be an app.*
+
+Choose whatever name you like and where your project will be saved.
+
+![Target settings with the Main Interface field](/images/posts/navegacao-em-viewcode/main-interface.jpg)
+
+*Remove the Main reference from Main Interface and leave it empty.*
+
+![Xcode context menu with Delete over the Main.storyboard file](/images/posts/navegacao-em-viewcode/apagar-main.jpg)
+
+*Delete the Main.storyboard file and choose Move to Trash 🗑*
+
+![Info.plist with the Main storyboard reference highlighted](/images/posts/navegacao-em-viewcode/info-plist.jpg)
+
+*Finally, remove the Main reference from the Info.plist.*
+
+## 2. Set up the SceneDelegate
+
+In the `scene` function, set up the window your app will show so it starts from a `navigationController` that holds our `ViewController`, like this:
+
+![The SceneDelegate scene function in Xcode](/images/posts/navegacao-em-viewcode/scene-delegate.jpg)
+
+*This is the scene function.*
+
+```swift
+guard let windowScene = (scene as? UIWindowScene) else { return }
+let window = UIWindow(windowScene: windowScene)
+
+let navigationController = UINavigationController()
+navigationController.viewControllers = [ViewController()]
+
+window.rootViewController = navigationController
+
+self.window = window
+window.makeKeyAndVisible()
+```
+
+![SceneDelegate with the code above](/images/posts/navegacao-em-viewcode/scene-delegate-codigo.jpg)
+
+*It should look something like this.*
+
+To check that it worked, go to your `ViewController` and set the `backgroundColor` to a different color. It should look like this:
+
+![Simulator with a fully red screen next to the ViewController code](/images/posts/navegacao-em-viewcode/teste-cor.jpg)
+
+*(I'm testing on the iPod touch 7th generation.)*
+
+## 3. Navigating with a button
+
+First, create the button in your `ViewController`:
+
+```swift
+let button: UIButton = {
+    let button = UIButton()
+    return button
+}()
+```
+
+Now, set some properties on the button:
+
+```swift
+let button: UIButton = {
+    let button = UIButton()
+    button.setTitle("Show 2nd View", for: .normal)
+    button.backgroundColor = .blue
+    button.frame = CGRect(x: 50, y: 50, width: 200, height: 30)
+    button.layer.cornerRadius = 15
+    return button
+}()
+```
+
+Add the button to your `ViewController`'s view with:
+
+```swift
+view.addSubview(button)
+```
+
+It should look like this:
+
+![Simulator with a blue Show 2nd View button at the top of the screen](/images/posts/navegacao-em-viewcode/botao.jpg)
+
+Now let's build the other screen, the one that appears when we tap the button:
+
+```swift
+class SecondViewController: UIViewController {
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        view.backgroundColor = .green
+    }
+}
+```
+
+Create an instance of it in your first view controller:
+
+```swift
+let secondViewController = SecondViewController()
+```
+
+Then add the button's function to the main `ViewController`. If the button lived in a separate view, we'd need a **delegate**; since we're using the view controller's default view, we can do it directly:
+
+```swift
+@objc func tappedButton() {
+    navigationController?.pushViewController(secondViewController, animated: true)
+}
+```
+
+Finally, add this function as the button's target so it's called every time the button is tapped. Go back to the button's properties and add:
+
+```swift
+button.addTarget(self, action: #selector(tappedButton), for: .touchUpInside)
+```
+
+![ViewController with the button, its target and the SecondViewController](/images/posts/navegacao-em-viewcode/botao-codigo.jpg)
+
+*Your code should look something like this.*
+
+![Two simulators: the screen with the button and, after the tap, the green screen](/images/posts/navegacao-em-viewcode/botao-navegando.jpg)
+
+*Done 🎉*
+
+## 4. Navigating with a tableViewCell
+
+First, create the `tableView` and set some properties:
+
+```swift
+let tableView: UITableView = {
+    let tableView = UITableView()
+    tableView.frame = CGRect(x: 50, y: 90, width: 200, height: 400)
+    tableView.backgroundColor = .systemPink
+    tableView.rowHeight = 50
+    return tableView
+}()
+```
+
+Create an extension for `UITableViewDelegate` and `UITableViewDataSource`:
+
+```swift
+extension ViewController: UITableViewDelegate, UITableViewDataSource {
+}
+```
+
+![Xcode error saying ViewController doesn't conform to the protocol, with the Fix button](/images/posts/navegacao-em-viewcode/protocolos-fix.jpg)
+
+*Press Fix to generate the protocol methods.*
+
+![The extension with the two required methods generated by Xcode](/images/posts/navegacao-em-viewcode/protocolos-stubs.jpg)
+
+Set the number of rows to 8:
+
+```swift
+func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+    return 8
+}
+```
+
+And set up the cell you're going to show. In this tutorial we use this one:
+
+```swift
+func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+    let cell = tableView.dequeueReusableCell(withIdentifier: "MyCell", for: indexPath as IndexPath)
+    cell.backgroundColor = .purple
+    cell.textLabel?.text = "\(indexPath.row + 1)˚ TableViewCell"
+    return cell
+}
+```
+
+Now call everything in `viewDidLoad` to see what happens:
+
+```swift
+tableView.register(UITableViewCell.self, forCellReuseIdentifier: "MyCell")
+tableView.delegate = self
+tableView.dataSource = self
+view.addSubview(tableView)
+```
+
+![The complete ViewController with the tableView and the extension](/images/posts/navegacao-em-viewcode/tableview-codigo.jpg)
+
+*Your code should look something like this.*
+
+![Simulator with the blue button and a purple list of eight cells](/images/posts/navegacao-em-viewcode/tableview-simulador.jpg)
+
+*And your simulator like this.*
+
+Finally, implement the function called `didSelectRowAt` in the extension:
+
+![Xcode autocomplete showing tableView didSelectRowAt](/images/posts/navegacao-em-viewcode/did-select-row.jpg)
+
+And add these two lines:
+
+```swift
+func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+    navigationController?.pushViewController(secondViewController, animated: true)
+    tableView.deselectRow(at: indexPath, animated: false)
+}
+```
+
+<video src="/images/posts/navegacao-em-viewcode/resultado.mp4" poster="/images/posts/navegacao-em-viewcode/resultado.jpg" autoplay muted loop playsinline aria-label="Tapping a list cell opens the green screen"></video>
+
+It works! 🎉❤️
+
+## Useful links
+
+- [Entenda o "protocol delegate" em 10 minutos, by Thales Fraga (in Portuguese)](https://www.youtube.com/watch?v=SzSTLZTL0_A)
+- [Create UITableView programmatically in Swift (Stack Overflow)](https://stackoverflow.com/questions/40220905/create-uitableview-programmatically-in-swift)
+- [Make a UIButton programmatically in Swift (Stack Overflow)](https://stackoverflow.com/questions/24102191/make-a-uibutton-programmatically-in-swift)
+- [UIButton Configuration Tutorial: Getting Started (Kodeco)](https://www.kodeco.com/27854768-uibutton-configuration-tutorial-getting-started)

@@ -1,0 +1,56 @@
+{
+  "id": "__ID__",
+  "order": 99,
+  "featured": false,
+  "draft": true,
+  "category": "main",
+  "title": "__TITLE__",
+  "tagline": {
+    "pt": "",
+    "en": ""
+  },
+  "summary": {
+    "pt": "",
+    "en": ""
+  },
+  "overview": {
+    "pt": [
+      ""
+    ],
+    "en": [
+      ""
+    ]
+  },
+  "contributions": {
+    "pt": [
+      ""
+    ],
+    "en": [
+      ""
+    ]
+  },
+  "role": {
+    "pt": "",
+    "en": ""
+  },
+  "studio": "",
+  "period": "",
+  "status": "released",
+  "platforms": [],
+  "stack": [],
+  "tags": [],
+  "metrics": [],
+  "cover": "/images/projects/__ID__/cover.jpg",
+  "icon": "",
+  "gallery": [],
+  "links": [
+    {
+      "type": "website",
+      "url": ""
+    },
+    {
+      "type": "github",
+      "url": ""
+    }
+  ]
+}
