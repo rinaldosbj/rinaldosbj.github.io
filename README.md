@@ -236,7 +236,27 @@ Daqui pra frente, **todo `git push` publica uma nova versão**. Se algum conteú
 
 **Domínio próprio:** em Project → Settings → Domains, adicione `rinaldojunior.dev` (ou outro) e siga as instruções de DNS. Depois preencha `seo.siteUrl` em `site.json`.
 
-**Outras opções:** a Netlify também funciona sem mudanças (o arquivo `public/_redirects` já está pronto). Para GitHub Pages, troque `base` em `vite.config.js` para `'/nome-do-repositorio/'` e faça o build com `VITE_ROUTER=hash npm run build`.
+**Outras opções:** a Netlify também funciona sem mudanças (o arquivo `public/_redirects` já está pronto).
+
+### Publicar no GitHub Pages (rinaldosbj.github.io)
+
+O projeto já vem com o workflow `.github/workflows/deploy.yml`, que confere o conteúdo, gera o site e publica a cada `git push` na branch `main`.
+
+1. No GitHub, crie um repositório **público** com o nome exato `rinaldosbj.github.io`, sem README.
+2. Envie o projeto para ele (na pasta do projeto):
+   ```bash
+   git init
+   git add .
+   git commit -m "Primeira versão do portfólio"
+   git branch -M main
+   git remote add origin https://github.com/rinaldosbj/rinaldosbj.github.io.git
+   git push -u origin main
+   ```
+3. No repositório, abra **Settings → Pages** e, em **Build and deployment → Source**, escolha **GitHub Actions**.
+4. Abra a aba **Actions**: o workflow "Publicar no GitHub Pages" roda em 1 ou 2 minutos (se ele rodou antes do passo 3 e falhou, clique em **Re-run all jobs**).
+5. O site fica em `https://rinaldosbj.github.io/`. Preencha `seo.siteUrl` em `site.json` com esse endereço.
+
+Com outro nome de repositório (ex.: `portfolio`), o site fica em `https://rinaldosbj.github.io/portfolio/`; o workflow ajusta o endereço base sozinho. Endereços como `/projects/el-hero` abrem direto porque o workflow publica uma cópia do `index.html` como `404.html`.
 
 ---
 
