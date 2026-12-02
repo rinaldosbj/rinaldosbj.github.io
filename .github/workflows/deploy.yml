@@ -1,0 +1,56 @@
+# Publica o site no GitHub Pages a cada push na branch main.
+# Antes da primeira vez: no repositório, Settings → Pages → Source: "GitHub Actions".
+name: Publicar no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # permite publicar de novo pela aba Actions, sem push
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# só uma publicação por vez; uma nova cancela a que estiver no meio
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - run: npm ci
+
+      # Confere o conteúdo (npm run check) e gera o site em dist/.
+      # Repositório "rinaldosbj.github.io" → site em https://rinaldosbj.github.io/
+      # Qualquer outro nome → site em https://rinaldosbj.github.io/nome-do-repositorio/
+      - name: Build
+        run: npm run build
+        env:
+          BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
+
+      # O GitHub Pages não conhece as rotas do site (/projects/el-hero, /about...).
+      # Uma cópia do index.html como 404.html faz esses endereços abrirem direto.
+      - name: Rotas do site
+        run: cp dist/index.html dist/404.html
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./dist
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
