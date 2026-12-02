@@ -12,17 +12,15 @@ permissions:
   pages: write
   id-token: write
 
-# só uma publicação por vez; uma nova cancela a que estiver no meio
+# só uma publicação por vez; a que já começou termina antes da próxima
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  # 1. Gera o site e envia o pacote para o GitHub
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -33,16 +31,12 @@ jobs:
 
       - run: npm ci
 
-      # Confere o conteúdo (npm run check) e gera o site em dist/.
-      # Repositório "rinaldosbj.github.io" → site em https://rinaldosbj.github.io/
-      # Qualquer outro nome → site em https://rinaldosbj.github.io/nome-do-repositorio/
       - name: Build
         run: npm run build
         env:
           BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
 
-      # O GitHub Pages não conhece as rotas do site (/projects/el-hero, /about...).
-      # Uma cópia do index.html como 404.html faz esses endereços abrirem direto.
+      # Cópia do index.html como 404.html para as rotas (/about, /projects/...) abrirem direto
       - name: Rotas do site
         run: cp dist/index.html dist/404.html
 
@@ -52,5 +46,13 @@ jobs:
         with:
           path: ./dist
 
+  # 2. Publica o pacote num job separado (evita o erro "No artifacts named github-pages")
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
