@@ -99,6 +99,13 @@ for (const name of fs.readdirSync(projDir).filter((f) => f.endsWith('.json')).so
 if (site?.heroProject && !projects.has(site.heroProject)) {
   err(siteFile, `"heroProject" aponta para "${site.heroProject}", que não existe. Projetos: ${[...projects.keys()].join(', ')}`);
 }
+// "reel": os jogos do trailer no topo da página inicial
+for (const [i, r] of (site?.reel || []).entries()) {
+  const p = projects.get(r.project);
+  if (!p) err(siteFile, `"reel" item ${i + 1}: o projeto "${r.project}" não existe`);
+  else if (!p.cover) warn(siteFile, `"reel" item ${i + 1}: "${r.project}" não tem "cover"; ele não aparece no trailer`);
+  checkLangs(siteFile, r, 'caption');
+}
 
 // ---------- prêmios ----------
 const awardsFile = path.join(C, 'awards.json');

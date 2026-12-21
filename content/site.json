@@ -10,8 +10,8 @@
     "en": "Open to roles at game studios"
   },
   "headline": {
-    "pt": "Sou programador de jogos em Unity e C#. Trabalho com gameplay, sistemas, multiplayer, animação e performance, e já levei projetos do protótipo à loja, de um battle royale com mais de 1 milhão de downloads a jogos independentes premiados. Também tenho experiência com acessibilidade e pixel art.",
-    "en": "I'm a game programmer working in Unity and C#. I work on gameplay, systems, multiplayer, animation and performance, and I've taken projects from prototype to store release, from a battle royale with over 1 million downloads to award-winning indie games. I also have experience with accessibility and pixel art."
+    "pt": "Programador de jogos em Unity e C#. Gameplay, multiplayer e animação, do protótipo à loja.",
+    "en": "Game programmer working in Unity and C#. Gameplay, multiplayer and animation, from prototype to store release."
   },
   "location": {
     "pt": "Recife, Brasil",
@@ -34,6 +34,50 @@
     }
   ],
   "heroProject": "el-hero",
+  "reel": [
+    {
+      "project": "el-hero",
+      "caption": {
+        "pt": "Moonite Games, 2024 – 2025. Programei os veículos, as animações do multiplayer e o reviver em equipe.",
+        "en": "Moonite Games, 2024 – 2025. I built the vehicles, the multiplayer animations and the team revive."
+      }
+    },
+    {
+      "project": "cris-e-bento",
+      "caption": {
+        "pt": "Meu jogo atual. Programação, game design e arte.",
+        "en": "My current game. Programming, game design and art."
+      }
+    },
+    {
+      "project": "an-otter-time",
+      "caption": {
+        "pt": "Vencedor do Swift Student Challenge 2024. Programação, roteiro e arte.",
+        "en": "Swift Student Challenge 2024 winner. Programming, writing and art."
+      }
+    },
+    {
+      "project": "cronicas-de-liro",
+      "caption": {
+        "pt": "Zun Games, finalista do Campus Mobile. Programação em Unity.",
+        "en": "Zun Games, Campus Mobile finalist. Unity programming."
+      }
+    },
+    {
+      "project": "abobrinha",
+      "caption": {
+        "pt": "Plataforma em pixel art, feito sozinho.",
+        "en": "A pixel-art platformer I made solo."
+      }
+    },
+    {
+      "project": "hacker-green",
+      "caption": {
+        "pt": "Game jam. Programação em Unity, puzzles entre 2D e 3D.",
+        "en": "Game jam. Unity programming, puzzles that mix 2D and 3D."
+      }
+    }
+  ],
   "cv": {
     "pt": "/cv/rinaldo-junior-cv-pt.pdf",
     "en": "/cv/rinaldo-junior-cv-en.pdf"

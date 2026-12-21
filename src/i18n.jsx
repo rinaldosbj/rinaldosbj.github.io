@@ -20,6 +20,8 @@ const dict = {
     'hero.viewProjects': 'Ver projetos',
     'hero.contact': 'Fale comigo',
     'hero.featured': 'Projeto em destaque',
+    'hero.cv': 'Baixar currículo',
+    'hero.reel': 'Jogos em que trabalhei',
 
     'home.more': 'Mais projetos',
     'home.aboutCta': 'Conheça minha trajetória',
@@ -158,6 +160,8 @@ const dict = {
     'hero.viewProjects': 'View projects',
     'hero.contact': 'Get in touch',
     'hero.featured': 'Featured project',
+    'hero.cv': 'Download CV',
+    'hero.reel': 'Games I worked on',
 
     'home.more': 'More projects',
     'home.aboutCta': 'Read my story',
