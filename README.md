@@ -257,7 +257,7 @@ O projeto já vem com o workflow `.github/workflows/deploy.yml`, que confere o c
 4. Abra a aba **Actions**: o workflow "Publicar no GitHub Pages" roda em 1 ou 2 minutos (se ele rodou antes do passo 3 e falhou, clique em **Re-run all jobs**).
 5. O site fica em `https://rinaldosbj.github.io/`. Preencha `seo.siteUrl` em `site.json` com esse endereço.
 
-Com outro nome de repositório (ex.: `portfolio`), o site fica em `https://rinaldosbj.github.io/portfolio/`; o workflow ajusta o endereço base sozinho. Endereços como `/projects/el-hero` abrem direto porque o workflow publica uma cópia do `index.html` como `404.html`.
+Com outro nome de repositório (ex.: `portfolio`), o site fica em `https://rinaldosbj.github.io/portfolio/`; o workflow ajusta o endereço base sozinho. Endereços como `/projects/el-hero` abrem direto porque o build grava um arquivo HTML para cada página (`scripts/pages.mjs`), com título, descrição e imagem próprios para o Google e para a prévia de links.
 
 ---
 

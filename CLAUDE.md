@@ -33,6 +33,8 @@ Time (and Again). Está buscando vaga em estúdio, de preferência com pagamento
   Imagens em `public/images/`.
 - `npm run dev` para rodar; `npm run check` confere o conteúdo (roda sozinho antes do build);
   `npm run build` gera o site em `dist/`.
+- Depois do build, `scripts/pages.mjs` grava um HTML por endereço (e o `404.html`), com título,
+  descrição e imagem próprios. Página fixa nova em `src/App.jsx` precisa entrar na lista de lá.
 - Deploy: cada push na `main` publica no GitHub Pages pelo workflow
   `.github/workflows/deploy.yml` (job de build e job de deploy separados, de propósito).
 
@@ -64,6 +66,5 @@ Time (and Again). Está buscando vaga em estúdio, de preferência com pagamento
 
 ## Pendências
 
-1. Pôr o link do portfólio no cabeçalho dos dois currículos e gerar os PDFs de novo.
-2. A capa do El Hero tem só 843 px de largura e fica um pouco borrada em tela grande; trocar
+1. A capa do El Hero tem só 843 px de largura e fica um pouco borrada em tela grande; trocar
    quando ele mandar uma maior.
