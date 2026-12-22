@@ -105,6 +105,7 @@ for (const [i, r] of (site?.reel || []).entries()) {
   if (!p) err(siteFile, `"reel" item ${i + 1}: o projeto "${r.project}" não existe`);
   else if (!p.cover) warn(siteFile, `"reel" item ${i + 1}: "${r.project}" não tem "cover"; ele não aparece no trailer`);
   checkLangs(siteFile, r, 'caption');
+  for (const shot of r.shots || []) checkImage(siteFile, shot, `"reel" item ${i + 1}, imagem`);
 }
 
 // ---------- prêmios ----------

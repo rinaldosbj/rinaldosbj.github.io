@@ -44,3 +44,9 @@ export const BackIcon = (p) => (
 export const HomeIcon = (p) => (
   <svg {...base} {...p}><path d="M4 10.5 12 4l8 6.5" /><path d="M6 9v10.5h12V9" /><path d="M10 19.5v-5h4v5" /></svg>
 );
+export const PauseIcon = (p) => (
+  <svg {...base} width={16} height={16} {...p}><path d="M8.5 5.5v13M15.5 5.5v13" /></svg>
+);
+export const PlayIcon = (p) => (
+  <svg {...base} width={16} height={16} {...p}><path d="M8 5.5v13l10.5-6.5z" /></svg>
+);

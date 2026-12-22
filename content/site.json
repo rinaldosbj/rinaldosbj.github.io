@@ -40,14 +40,22 @@
       "caption": {
         "pt": "Moonite Games, 2024 – 2025. Programei os veículos, as animações do multiplayer e o reviver em equipe.",
         "en": "Moonite Games, 2024 – 2025. I built the vehicles, the multiplayer animations and the team revive."
-      }
+      },
+      "shots": [
+        "/images/projects/el-hero/cover.jpg",
+        "/images/projects/el-hero/grau-bike.mp4"
+      ]
     },
     {
       "project": "cris-e-bento",
       "caption": {
         "pt": "Meu jogo atual. Programação, game design e arte.",
         "en": "My current game. Programming, game design and art."
-      }
+      },
+      "shots": [
+        "/images/projects/cris-e-bento/banner.jpg",
+        "/images/projects/cris-e-bento/dialogo-floresta.jpg"
+      ]
     },
     {
       "project": "an-otter-time",
@@ -68,14 +76,24 @@
       "caption": {
         "pt": "Plataforma em pixel art, feito sozinho.",
         "en": "A pixel-art platformer I made solo."
-      }
+      },
+      "shots": [
+        "/images/projects/abobrinha/cover.jpg",
+        "/images/projects/abobrinha/plataformas.jpg",
+        "/images/projects/abobrinha/checkpoint.jpg"
+      ]
     },
     {
       "project": "hacker-green",
       "caption": {
         "pt": "Game jam. Programação em Unity, puzzles entre 2D e 3D.",
         "en": "Game jam. Unity programming, puzzles that mix 2D and 3D."
-      }
+      },
+      "shots": [
+        "/images/projects/hacker-green/cover.jpg",
+        "/images/projects/hacker-green/tela-1.jpg",
+        "/images/projects/hacker-green/tela-2.jpg"
+      ]
     }
   ],
   "cv": {

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { about, asset, heroProject, mainProjects, posts, site, testimonials } from '../content.js';
+import { about, asset, posts, projects, site, testimonials } from '../content.js';
 import { useLang } from '../i18n.jsx';
 import { usePageMeta } from '../seo.js';
 import ProjectCard from '../components/ProjectCard.jsx';
@@ -7,7 +7,7 @@ import PostList from '../components/PostList.jsx';
 import CopyEmail from '../components/CopyEmail.jsx';
 import Testimonials from '../components/Testimonials.jsx';
 import AboutTeaser from '../components/AboutTeaser.jsx';
-import Trailer from '../components/Trailer.jsx';
+import Trailer, { reelProjects } from '../components/Trailer.jsx';
 
 function SectionHead({ title, to, linkText }) {
   return (
@@ -22,7 +22,9 @@ export default function Home() {
   const { t, tr } = useLang();
   usePageMeta(null);
 
-  const others = mainProjects.filter((p) => p.id !== heroProject?.id).slice(0, 6);
+  // o trailer já mostra os jogos principais; aqui entram os que ficaram de fora dele
+  const inReel = new Set(reelProjects().map((x) => x.p.id));
+  const others = projects.filter((p) => !inReel.has(p.id)).slice(0, 3);
   const latestPosts = posts.slice(0, 3);
   const quotes = testimonials.filter((x) => x.highlight).slice(0, 2);
 
@@ -35,8 +37,8 @@ export default function Home() {
           <div className="wrap">
             <SectionHead title={<span id="more-projects">{t('home.more')}</span>} to="/projects" linkText={t('home.allProjects')} />
             <div className="gallery">
-              {others.map((p, i) => (
-                <ProjectCard key={p.id} project={p} wide={i === 0 && p.featured} />
+              {others.map((p) => (
+                <ProjectCard key={p.id} project={p} />
               ))}
             </div>
           </div>
