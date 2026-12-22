@@ -9,13 +9,14 @@ import { DownloadIcon, PauseIcon, PlayIcon } from './Icons.jsx';
 // frase e botões por cima; no celular, ela vira um quadro entre o texto e as
 // miniaturas. O trailer passa sozinho: mostra as imagens de cada jogo ("shots"
 // em "reel", no content/site.json; sem elas, só a capa) e segue para o próximo.
-// A barra na miniatura mostra quanto falta. A passagem pausa com o mouse ou o
-// foco do teclado nas miniaturas, fora da tela, com a aba escondida
-// e pelo botão de pausa. Quem prefere menos movimento vê só as capas, paradas.
+// A barra na miniatura mostra quanto falta. A passagem pausa pelo botão, com o
+// foco do teclado nas miniaturas, fora da tela e com a aba escondida. O mouse
+// por cima não pausa: parecia que o trailer tinha travado. Quem prefere menos movimento vê só as capas, paradas.
 // Clicar na imagem, no nome do jogo ou em "Ver projeto" abre a página dele.
 
 const SHOT_MS = 4200; // tempo de cada imagem
 const MIN_MS = 6500; // tempo mínimo de cada jogo
+const MAX_STEP_MS = 1000; // quanto o relógio pode andar entre dois quadros
 
 const isVideo = (src) => /\.(mp4|webm)$/i.test(src);
 
@@ -41,16 +42,15 @@ export default function Trailer() {
   const [userPaused, setUserPaused] = useState(false);
 
   const root = useRef(null);
-  const reel = useRef(null);
   const tabs = useRef([]);
   const bars = useRef([]);
   const clock = useRef({ sel: 0, shot: 0, elapsed: 0 });
-  const holds = useRef({ hover: false, focus: false, hidden: false, away: false });
+  const holds = useRef({ focus: false, hidden: false, away: false });
   const userPausedRef = useRef(false);
   userPausedRef.current = userPaused;
 
   const cur = items[sel] || items[0];
-  const shots = still ? [cur?.p.cover] : cur?.shots || [];
+  const shots = still ? [cur?.shots.find((s) => !isVideo(s)) || cur?.p.cover] : cur?.shots || [];
   const frameSrc = shots[Math.min(shot, shots.length - 1)];
   const cv = site.cv?.[lang] || site.cv?.pt || site.cv?.en;
   const href = cur ? `/projects/${cur.p.id}` : '/projects';
@@ -102,11 +102,11 @@ export default function Trailer() {
     let raf;
     let last = performance.now();
     const tick = (now) => {
-      const dt = Math.min(now - last, 100);
+      const dt = Math.min(now - last, MAX_STEP_MS);
       last = now;
       const c = clock.current;
       const h = holds.current;
-      if (!(h.hover || h.focus || h.hidden || h.away || userPausedRef.current)) c.elapsed += dt;
+      if (!(h.focus || h.hidden || h.away || userPausedRef.current)) c.elapsed += dt;
       const it = items[c.sel];
       const per = it.total / it.shots.length;
       if (c.elapsed >= it.total) {
@@ -145,10 +145,9 @@ export default function Trailer() {
       tabs.current[pick(moves[e.key])]?.focus();
     }
   };
-  const hold = (k, v) => () => { holds.current[k] = v; };
-  const onBlur = (e) => {
-    if (!reel.current?.contains(e.relatedTarget)) holds.current.focus = false;
-  };
+  // só o foco do teclado pausa; o clique do mouse também foca a miniatura, mas não pausa
+  const onFocus = (e) => { holds.current.focus = e.target.matches(':focus-visible'); };
+  const onBlur = () => { holds.current.focus = false; };
 
   const perShot = cur ? cur.total / cur.shots.length : SHOT_MS;
 
@@ -168,6 +167,13 @@ export default function Trailer() {
           )}
           <h1 className="trailer-name" id="trailer-name">{site.name}</h1>
           <p className="trailer-lede">{tr(site.headline)}</p>
+          {site.proofs?.length > 0 && (
+            <ul className="trailer-proofs">
+              {site.proofs.map((x) => (
+                <li key={x.project}><Link to={`/projects/${x.project}`}>{tr(x.text)}</Link></li>
+              ))}
+            </ul>
+          )}
           <div className="actions">
             <Link to="/projects" className="btn btn-primary">{t('hero.viewProjects')}</Link>
             {cv ? (
@@ -204,19 +210,14 @@ export default function Trailer() {
         </div>
 
         {cur && (
-          <div
-            className="trailer-reel"
-            ref={reel}
-            onMouseEnter={hold('hover', true)}
-            onMouseLeave={hold('hover', false)}
-            onFocus={hold('focus', true)}
-            onBlur={onBlur}
-          >
-            <div className="trailer-caption" id="trailer-panel" role="tabpanel" aria-labelledby={`trailer-tab-${sel}`} key={sel}>
-              <h2 className="trailer-title">
-                <Link to={href}>{cur.p.title}</Link>
-              </h2>
-              {cur.caption && <p>{tr(cur.caption)}</p>}
+          <div className="trailer-reel">
+            <div className="trailer-bar">
+              <div className="trailer-caption" id="trailer-panel" role="tabpanel" aria-labelledby={`trailer-tab-${sel}`} key={sel}>
+                <h2 className="trailer-title">
+                  <Link to={href}>{cur.p.title}</Link>
+                </h2>
+                {cur.caption && <p>{tr(cur.caption)}</p>}
+              </div>
               <div className="trailer-controls">
                 <Link to={href} className="trailer-open" aria-hidden="true" tabIndex={-1}>
                   {t('project.view')}
@@ -235,7 +236,7 @@ export default function Trailer() {
               </div>
             </div>
             {items.length > 1 && (
-              <div className="trailer-thumbs" role="tablist" aria-label={t('hero.reel')} onKeyDown={onKey}>
+              <div className="trailer-thumbs" role="tablist" aria-label={t('hero.reel')} onKeyDown={onKey} onFocus={onFocus} onBlur={onBlur}>
                 {items.map((it, i) => (
                   <button
                     key={it.p.id}

@@ -53,14 +53,14 @@
   ],
   "bio": {
     "pt": [
-      "Sou desenvolvedor de jogos em Recife. Passei quase dois anos como desenvolvedor Unity 3D na Moonite Games, onde implementei mecânicas de gameplay, interfaces, sistemas de animação e cinemática inversa, e otimizei jogos para rodar bem em celulares.",
+      "Sou programador de jogos em Recife, com mais de 2 anos de experiência em desenvolvimento de jogos, em estúdio e de forma independente. Fui desenvolvedor Unity 3D na Moonite Games, onde implementei mecânicas de gameplay, interfaces, sistemas de animação e cinemática inversa, e otimizei jogos para rodar bem em celulares.",
       "Antes disso, fiz parte da Apple Developer Academy na UFPE, criando jogos e apps para iOS, macOS e watchOS em equipes multidisciplinares, da ideação e pesquisa ao protótipo e à publicação.",
-      "Acessibilidade em jogos é uma das minhas especialidades: ela guiou o Wave Pong, jogável por pessoas cegas, e foi o tema da mesa redonda de que participei no Rec'n'Play 2025. Também desenho, inclusive em pixel art, e uso isso quando o projeto pede. Hoje curso Ciência da Computação na UFPE e procuro uma vaga em um estúdio onde eu possa contribuir com gameplay, sistemas e acabamento."
+      "Também desenho, inclusive em pixel art, e uso isso quando o projeto pede. Tenho ainda experiência com acessibilidade em jogos, que vem do Wave Pong, jogável por pessoas cegas. Hoje curso Ciência da Computação na UFPE e procuro uma vaga em um estúdio onde eu possa contribuir com gameplay, sistemas e acabamento."
     ],
     "en": [
-      "I'm a game developer based in Recife, Brazil. I spent nearly two years as a Unity 3D developer at Moonite Games, where I implemented gameplay mechanics, UI, animation systems and inverse kinematics, and optimized games to run well on phones.",
+      "I'm a game programmer based in Recife, Brazil, with more than 2 years of game development experience, both at a studio and independently. I was a Unity 3D developer at Moonite Games, where I implemented gameplay mechanics, UI, animation systems and inverse kinematics, and optimized games to run well on phones.",
       "Before that I was part of the Apple Developer Academy at UFPE, building games and apps for iOS, macOS and watchOS in multidisciplinary teams, from ideation and research through prototyping and release.",
-      "Accessibility in games is one of my specialties: it shaped Wave Pong, which blind players can play, and it was the topic of the panel I joined at Rec'n'Play 2025. I also draw, including pixel art, and bring it in when a project calls for it. I'm currently studying Computer Science at UFPE and looking for a studio role where I can contribute to gameplay, systems and polish."
+      "I also draw, including pixel art, and bring it in when a project calls for it. I have experience with game accessibility too, from Wave Pong, which blind players can play. I'm currently studying Computer Science at UFPE and looking for a studio role where I can contribute to gameplay, systems and polish."
     ]
   },
   "experience": [
@@ -381,8 +381,8 @@
       "en": "Nice to meet you, I'm Rinaldo"
     },
     "text": {
-      "pt": "Troquei a Engenharia de Produção pela Ciência da Computação, passei pela Apple Developer Academy e fiz quase dois anos de Unity no El Hero. Na página Sobre está a minha trajetória completa: formação, experiência, palestras e o que colegas dizem sobre trabalhar comigo.",
-      "en": "I left Production Engineering for Computer Science, went through the Apple Developer Academy and spent nearly two years in Unity on El Hero. The About page has the full story: education, experience, talks and what colleagues say about working with me."
+      "pt": "Troquei a Engenharia de Produção pela Ciência da Computação, passei pela Apple Developer Academy e programei em Unity no El Hero, um battle royale com mais de 1 milhão de downloads. Na página Sobre está a minha trajetória completa: formação, experiência, palestras e o que colegas dizem sobre trabalhar comigo.",
+      "en": "I left Production Engineering for Computer Science, went through the Apple Developer Academy and worked in Unity on El Hero, a battle royale with over 1 million downloads. The About page has the full story: education, experience, talks and what colleagues say about working with me."
     },
     "facts": [
       {

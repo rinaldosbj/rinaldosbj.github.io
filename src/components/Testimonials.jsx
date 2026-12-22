@@ -11,8 +11,8 @@ const SOURCE = 'https://www.linkedin.com/in/rinaldosbj/details/recommendations/'
 // desde o começo (só invisível), então nada pula enquanto ele é digitado, e
 // leitores de tela recebem tudo de uma vez.
 
-const TYPE_TIME = 3200; // ms para digitar um depoimento inteiro, sem contar as pausas
-const MAX_TIME = 4200; // ms no máximo, com as pausas
+const TYPE_TIME = 900; // ms para digitar um depoimento inteiro, sem contar as pausas
+const MAX_TIME = 1200; // ms no máximo, com as pausas
 
 // Momento (em ms) em que cada letra aparece: um ritmo de digitação com
 // pequenas variações e pausas curtas depois de vírgulas e pontos.
@@ -24,8 +24,8 @@ function schedule(text) {
     t += base * (0.55 + Math.random() * 0.9);
     times.push(t);
     const c = text[i];
-    if (c === ',' || c === ';' || c === ':') t += 90;
-    else if (c === '.' || c === '!' || c === '?') t += 200;
+    if (c === ',' || c === ';' || c === ':') t += 25;
+    else if (c === '.' || c === '!' || c === '?') t += 55;
   }
   const k = t > MAX_TIME ? MAX_TIME / t : 1;
   return times.map((x) => x * k);
@@ -137,7 +137,7 @@ export default function Testimonials({ items, showSource = true }) {
       <div className="testimonials">
         {items.map((x, i) => (
           // lado a lado, o segundo começa um pouco depois do primeiro
-          <Testimonial key={x.id} item={x} delay={(i % 2) * 450} />
+          <Testimonial key={x.id} item={x} delay={(i % 2) * 150} />
         ))}
       </div>
       {showSource && (

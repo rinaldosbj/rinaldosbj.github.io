@@ -15,12 +15,12 @@
   "overview": {
     "pt": [
       "El Hero é um jogo de ação e aventura do gênero battle royale para celulares, desenvolvido e publicado pela Moonite Games, e o primeiro battle royale 100% brasileiro. A cultura brasileira aparece nos mapas, nos veículos e nas skins. O jogo chegou ao 1º lugar na App Store e no Google Play, passou de 1 milhão de downloads e reunia centenas de milhares de jogadores online.",
-      "Trabalhei no jogo por quase dois anos como desenvolvedor Unity 3D na Moonite. Fui o responsável por todos os veículos, pelo sistema de animações do multiplayer e pela vida dos jogadores, com a mecânica de reviver o colega nas partidas de times. Também fiz HUDs de personagem customizáveis e cuidei da manutenção, da escalabilidade e da performance do código, sempre mantendo a compatibilidade entre cliente e servidor no multiplayer.",
+      "Trabalhei no jogo como desenvolvedor Unity 3D na Moonite. Fui o responsável por todos os veículos, pelo sistema de animações do multiplayer e pela vida dos jogadores, com a mecânica de reviver o colega nas partidas de times. Também fiz HUDs de personagem customizáveis e cuidei da manutenção, da escalabilidade e da performance do código, sempre mantendo a compatibilidade entre cliente e servidor no multiplayer.",
       "O projeto foi pausado em dezembro de 2025."
     ],
     "en": [
       "El Hero is a battle royale action-adventure game for mobile, developed and published by Moonite Games, and the first battle royale made entirely in Brazil. Brazilian culture shows up in its maps, vehicles and skins. The game reached #1 on the App Store and Google Play, passed 1 million downloads and drew hundreds of thousands of players online.",
-      "I worked on it for nearly two years as a Unity 3D developer at Moonite. I owned every vehicle in the game, the multiplayer animation system and player health, including the teammate revive mechanic in team matches. I also built customizable character HUDs and worked on code maintenance, scalability and performance, keeping client and server compatible in multiplayer.",
+      "I worked on it as a Unity 3D developer at Moonite. I owned every vehicle in the game, the multiplayer animation system and player health, including the teammate revive mechanic in team matches. I also built customizable character HUDs and worked on code maintenance, scalability and performance, keeping client and server compatible in multiplayer.",
       "The project was paused in December 2025."
     ]
   },

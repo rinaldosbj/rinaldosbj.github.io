@@ -1,0 +1,181 @@
+{
+  "id": "pavio",
+  "order": 2.5,
+  "featured": false,
+  "draft": false,
+  "category": "main",
+  "title": "Pavio",
+  "tagline": {
+    "pt": "A Bíblia inteira no seu ritmo",
+    "en": "The whole Bible, at your own pace"
+  },
+  "summary": {
+    "pt": "App de leitura da Bíblia com um plano que se reajusta quando você perde um dia. Ideia minha, feito sozinho como experimento para me atualizar nos processos de criação com IA.",
+    "en": "A Bible reading app with a plan that readjusts when you miss a day. My own idea, built solo as an experiment to get up to date with AI-assisted creation."
+  },
+  "overview": {
+    "pt": [
+      "O Pavio acompanha a leitura da Bíblia inteira em um ano, ou no prazo que a pessoa escolher. O nome vem de Isaías 42:3, \"não apagará o pavio que fumega\", e dessa frase sai a regra principal do app: ele não cobra pelos dias perdidos.",
+      "Cada dia de leitura mantém uma chama acesa. Ela pode ficar baixa, mas nunca volta a zero, e qualquer leitura a reacende. É uma ideia que vem dos jogos, a sequência de dias, sem a punição que costuma vir junto.",
+      "A ideia é autoral, e o projeto também é um experimento: comecei o Pavio em dezembro de 2026 para me atualizar nos processos de criação com IA, levando um produto do conceito até uma versão que dá para usar."
+    ],
+    "en": [
+      "Pavio guides you through the whole Bible in a year, or in whatever time you choose. The name is Portuguese for \"wick\" and comes from Isaiah 42:3, about the smoldering wick that will not be put out. The app's main rule comes from that line: it doesn't hold missed days against you.",
+      "Each day of reading keeps a flame lit. It can burn low, but it never goes back to zero, and any reading brings it back. It's an idea borrowed from games, the daily streak, without the punishment that usually comes with it.",
+      "The concept is my own, and the project is also an experiment: I started Pavio in December 2026 to get up to date with AI-assisted creation, taking a product from concept to a version people can use."
+    ]
+  },
+  "sections": [
+    {
+      "title": {
+        "pt": "O plano que se ajusta",
+        "en": "A plan that adjusts"
+      },
+      "body": {
+        "pt": [
+          "O motor do plano divide a Bíblia em leituras medidas em minutos. Um atraso pequeno, de até dois dias de leitura, é absorvido nos sete dias seguintes sem perguntar nada. Quando o atraso é maior, o app oferece caminhos: espalhar as leituras pelas próximas semanas, com um limite por dia, mudar a data final ou recomeçar de hoje.",
+          "Ele foi escrito em funções puras, que recebem o estado do plano e a data e devolvem o que ler. Assim, dá para testar um ano inteiro de leitura, com atrasos e retomadas, sem abrir o app."
+        ],
+        "en": [
+          "The plan engine splits the Bible into readings measured in minutes. A small delay, up to two days of reading, is absorbed over the next seven days without asking anything. For bigger ones, the app offers a way back: spread the readings over the coming weeks with a daily limit, move the end date, or start again from today.",
+          "It's written as pure functions that take the plan's state and a date and return what to read. That makes it possible to test a full year of reading, delays and comebacks included, without opening the app."
+        ]
+      }
+    },
+    {
+      "title": {
+        "pt": "Em que pé está",
+        "en": "Where it stands"
+      },
+      "body": {
+        "pt": [
+          "A versão web está no ar, e a de Android está em preparação para a Play Store. O app funciona sem cadastro; quem quiser levar o plano para outro aparelho pode entrar com uma conta. As telas estão em português."
+        ],
+        "en": [
+          "The web version is live, and the Android version is being prepared for the Play Store. The app works without signing up; anyone who wants their plan on another device can use an account. The interface is in Portuguese."
+        ]
+      }
+    }
+  ],
+  "contributions": {
+    "pt": [
+      "Conceito, regras da chama e design das telas",
+      "App em React Native e TypeScript, com o mesmo código na web e no Android",
+      "Motor do plano de leitura, com testes automatizados",
+      "Leitura sem internet, busca, marcações e anotações",
+      "Conta, sincronização e grupos de leitura com Supabase",
+      "Widget para a tela inicial do Android"
+    ],
+    "en": [
+      "Concept, flame rules and screen design",
+      "React Native and TypeScript app, sharing one codebase between web and Android",
+      "Reading plan engine, with automated tests",
+      "Offline reading, search, highlights and notes",
+      "Accounts, sync and reading groups with Supabase",
+      "Android home screen widget"
+    ]
+  },
+  "role": {
+    "pt": "Criador e desenvolvedor",
+    "en": "Creator and developer"
+  },
+  "studio": "",
+  "period": "2026",
+  "status": "in-development",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "stack": [
+    "React Native",
+    "Expo",
+    "TypeScript",
+    "Supabase"
+  ],
+  "tags": [
+    "App",
+    {
+      "pt": "Projeto autoral",
+      "en": "Original project"
+    },
+    {
+      "pt": "Criação com IA",
+      "en": "AI-assisted"
+    }
+  ],
+  "metrics": [],
+  "cover": "/images/projects/pavio/cover.jpg",
+  "icon": "/images/projects/pavio/icon.png",
+  "transition": "flame",
+  "linksTitle": {
+    "pt": "Experimentar",
+    "en": "Try it"
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/pavio/hoje.jpg",
+      "alt": {
+        "pt": "Tela Hoje do Pavio, com a frase Boa noite, a chama segue acesa, e três leituras que somam 17 minutos",
+        "en": "Pavio's Today screen, with a good evening message saying the flame is still lit and three readings adding up to 17 minutes"
+      },
+      "caption": {
+        "pt": "As leituras do dia, em minutos",
+        "en": "The day's readings, in minutes"
+      }
+    },
+    {
+      "src": "/images/projects/pavio/plano.jpg",
+      "alt": {
+        "pt": "Tela Plano no dia 42 de 365, com o progresso e um calendário das últimas seis semanas",
+        "en": "Plan screen on day 42 of 365, with progress and a calendar of the last six weeks"
+      },
+      "caption": {
+        "pt": "O plano e as últimas semanas",
+        "en": "The plan and the last few weeks"
+      }
+    },
+    {
+      "src": "/images/projects/pavio/chama.jpg",
+      "alt": {
+        "pt": "Tela Sua chama, com uma chama acesa e a contagem de 41 dias acesos",
+        "en": "Your flame screen, with a lit flame and a count of 41 days"
+      },
+      "caption": {
+        "pt": "A chama, que nunca volta a zero",
+        "en": "The flame, which never goes back to zero"
+      }
+    },
+    {
+      "src": "/images/projects/pavio/biblia.jpg",
+      "alt": {
+        "pt": "Tela Bíblia, com busca, o botão para continuar em Êxodo e os capítulos de Gênesis",
+        "en": "Bible screen, with search, a button to continue in Exodus and the chapters of Genesis"
+      },
+      "caption": {
+        "pt": "Busca e leitura livre",
+        "en": "Search and free reading"
+      }
+    },
+    {
+      "src": "/images/projects/pavio/compartilhar.jpg",
+      "alt": {
+        "pt": "Tela Compartilhar, com um versículo sobre a foto de um vale e opções de estilo e fundo",
+        "en": "Share screen, with a verse over a photo of a valley and options for style and background"
+      },
+      "caption": {
+        "pt": "Versículo pronto para compartilhar",
+        "en": "A verse ready to share"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "website",
+      "url": "https://pavio-eta.vercel.app",
+      "label": {
+        "pt": "Abrir o Pavio na web",
+        "en": "Open Pavio on the web"
+      }
+    }
+  ]
+}

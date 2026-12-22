@@ -115,7 +115,7 @@ function ProjectView({ project: p }) {
         <aside className="project-aside">
           {links.length > 0 && (
             <section>
-              <h2 className="block-title">{t('project.links')}</h2>
+              <h2 className="block-title">{tr(p.linksTitle) || t('project.links')}</h2>
               <ul className="link-list">
                 {links.map((l) => (
                   <li key={l.url}>

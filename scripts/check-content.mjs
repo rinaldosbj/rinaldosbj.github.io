@@ -43,7 +43,7 @@ function checkImage(file, p, label) {
 const LINK_TYPES = ['website', 'appstore', 'playstore', 'itch', 'steam', 'github', 'video', 'instagram', 'other'];
 const STATUSES = ['released', 'in-development', 'prototype', 'jam'];
 const KINDS = ['winner', 'finalist', 'recognition', 'selection'];
-const TRANSITIONS = ['leaves', 'grau', 'rocket', 'wave', 'bats', 'vignette', 'soul'];
+const TRANSITIONS = ['leaves', 'grau', 'rocket', 'wave', 'bats', 'vignette', 'soul', 'flame'];
 
 // ---------- site ----------
 const siteFile = path.join(C, 'site.json');
@@ -98,6 +98,11 @@ for (const name of fs.readdirSync(projDir).filter((f) => f.endsWith('.json')).so
 }
 if (site?.heroProject && !projects.has(site.heroProject)) {
   err(siteFile, `"heroProject" aponta para "${site.heroProject}", que não existe. Projetos: ${[...projects.keys()].join(', ')}`);
+}
+// "proofs": as linhas de destaque abaixo da frase, no topo da página inicial
+for (const [i, x] of (site?.proofs || []).entries()) {
+  if (!projects.has(x.project)) err(siteFile, `"proofs" item ${i + 1}: o projeto "${x.project}" não existe`);
+  checkLangs(siteFile, x, 'text', `proofs[${i}].text`);
 }
 // "reel": os jogos do trailer no topo da página inicial
 for (const [i, r] of (site?.reel || []).entries()) {

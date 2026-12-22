@@ -10,6 +10,7 @@ import WaveTransition, { WAVE_ASSETS } from './Wave.jsx';
 import BatsTransition, { BATS_ASSETS } from './Bats.jsx';
 import VignetteTransition, { VIGNETTE_ASSETS } from './Vignette.jsx';
 import SoulTransition, { SOUL_ASSETS } from './Soul.jsx';
+import FlameTransition, { FLAME_ASSETS } from './Flame.jsx';
 
 export const TRANSITIONS = {
   leaves: { Component: LeavesTransition, assets: LEAF_ASSETS },
@@ -19,6 +20,7 @@ export const TRANSITIONS = {
   bats: { Component: BatsTransition, assets: BATS_ASSETS },
   vignette: { Component: VignetteTransition, assets: VIGNETTE_ASSETS },
   soul: { Component: SoulTransition, assets: SOUL_ASSETS },
+  flame: { Component: FlameTransition, assets: FLAME_ASSETS },
 };
 
 // Baixa as imagens das transições com antecedência, para a animação

@@ -21,9 +21,9 @@ const dict = {
     'hero.contact': 'Fale comigo',
     'hero.featured': 'Projeto em destaque',
     'hero.cv': 'Baixar currículo',
-    'hero.reel': 'Jogos em que trabalhei',
-    'hero.pause': 'Pausar a passagem dos jogos',
-    'hero.play': 'Continuar a passagem dos jogos',
+    'hero.reel': 'Projetos em que trabalhei',
+    'hero.pause': 'Pausar a passagem dos projetos',
+    'hero.play': 'Continuar a passagem dos projetos',
 
     'home.more': 'Outros projetos',
     'home.aboutCta': 'Conheça minha trajetória',
@@ -163,7 +163,7 @@ const dict = {
     'hero.contact': 'Get in touch',
     'hero.featured': 'Featured project',
     'hero.cv': 'Download CV',
-    'hero.reel': 'Games I worked on',
+    'hero.reel': 'Projects I worked on',
     'hero.pause': 'Pause the slideshow',
     'hero.play': 'Resume the slideshow',
 

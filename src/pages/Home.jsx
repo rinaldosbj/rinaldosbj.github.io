@@ -7,6 +7,7 @@ import PostList from '../components/PostList.jsx';
 import CopyEmail from '../components/CopyEmail.jsx';
 import Testimonials from '../components/Testimonials.jsx';
 import AboutTeaser from '../components/AboutTeaser.jsx';
+import AwardStrip from '../components/AwardStrip.jsx';
 import Trailer, { reelProjects } from '../components/Trailer.jsx';
 
 function SectionHead({ title, to, linkText }) {
@@ -44,6 +45,8 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      <AwardStrip />
 
       {quotes.length > 0 && (
         <section className="section" aria-labelledby="home-quotes">

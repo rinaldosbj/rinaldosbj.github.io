@@ -1,8 +1,8 @@
 {
   "name": "Rinaldo Júnior",
   "role": {
-    "pt": "Desenvolvedor de jogos e designer",
-    "en": "Game developer and designer"
+    "pt": "Programador de jogos",
+    "en": "Game programmer"
   },
   "status": {
     "show": false,
@@ -33,6 +33,22 @@
       "url": "https://rinaldosbj.itch.io"
     }
   ],
+  "proofs": [
+    {
+      "project": "el-hero",
+      "text": {
+        "pt": "El Hero: mais de 1 milhão de downloads",
+        "en": "El Hero: over 1 million downloads"
+      }
+    },
+    {
+      "project": "an-otter-time",
+      "text": {
+        "pt": "Vencedor do Swift Student Challenge 2024",
+        "en": "Swift Student Challenge 2024 winner"
+      }
+    }
+  ],
   "heroProject": "el-hero",
   "reel": [
     {
@@ -43,7 +59,7 @@
       },
       "shots": [
         "/images/projects/el-hero/cover.jpg",
-        "/images/projects/el-hero/grau-bike.mp4"
+        "/images/projects/el-hero/estande-bgs-trailer.jpg"
       ]
     },
     {
@@ -53,8 +69,17 @@
         "en": "My current game. Programming, game design and art."
       },
       "shots": [
-        "/images/projects/cris-e-bento/banner.jpg",
-        "/images/projects/cris-e-bento/dialogo-floresta.jpg"
+        "/images/projects/cris-e-bento/floresta.jpg"
+      ]
+    },
+    {
+      "project": "pavio",
+      "caption": {
+        "pt": "Meu app autoral, em desenvolvimento. Um experimento de criação com IA.",
+        "en": "My own app, in development. An experiment in AI-assisted creation."
+      },
+      "shots": [
+        "/images/projects/pavio/trailer.jpg"
       ]
     },
     {
@@ -90,9 +115,7 @@
         "en": "Game jam. Unity programming, puzzles that mix 2D and 3D."
       },
       "shots": [
-        "/images/projects/hacker-green/cover.jpg",
-        "/images/projects/hacker-green/tela-1.jpg",
-        "/images/projects/hacker-green/tela-2.jpg"
+        "/images/projects/hacker-green/cover.jpg"
       ]
     }
   ],
@@ -108,7 +131,7 @@
     }
   },
   "seo": {
-    "siteUrl": "",
+    "siteUrl": "https://rinaldosbj.github.io",
     "description": {
       "pt": "Portfólio de Rinaldo Júnior, desenvolvedor de jogos em Unity e no ecossistema Apple.",
       "en": "Portfolio of Rinaldo Júnior, game developer working in Unity and across Apple platforms."

@@ -18,6 +18,7 @@ Time (and Again). Está buscando vaga em estúdio, de preferência com pagamento
   não dar peso demais a ela. Música não é especialidade dele.
 - Pedir aprovação antes de qualquer mudança baseada em dados do LinkedIn.
 - Não adicionar Libras nem o voluntariado. Wave Pong não tem estúdio.
+- Ordem de prioridade: El Hero, Cris e Bento e, logo abaixo, Pavio (no trailer e em Projetos).
 - The Bridge fica com a menor prioridade entre os projetos.
 - Crônicas de Liro: feito na Zun Games, ele como Desenvolvedor Unity, finalista do Campus Mobile.
   Hacker Green: ele também como Desenvolvedor Unity.
@@ -39,16 +40,19 @@ Time (and Again). Está buscando vaga em estúdio, de preferência com pagamento
 
 - O topo é o **trailer** (`src/components/Trailer.jsx`, estilos em `src/styles/pages.css`): a
   imagem do jogo em destaque ocupa a faixa, avança sozinha pelas imagens de cada jogo e segue para
-  o próximo. Barra de progresso na miniatura, botão de pausa, pausa com mouse ou foco nas
+  o próximo. Barra de progresso na miniatura, botão de pausa, pausa com o foco do teclado nas
   miniaturas, fora da tela e com a aba escondida; parado para quem prefere menos movimento.
   Clicar na imagem ou no nome do jogo abre a página do projeto. No celular a imagem vira um quadro
   entre o texto e as miniaturas.
 - Os jogos do trailer, as legendas e as imagens de cada um ficam em `reel` no `content/site.json`
-  (`shots` aceita imagens e vídeo .mp4). Só imagens horizontais funcionam como fundo.
-- Abaixo: "Outros projetos" (só os que não estão no trailer), depoimentos com efeito de
-  digitação, blog, o convite "Prazer, Rinaldo" para o Sobre (`AboutTeaser.jsx`) e contato.
+  (`shots` aceita imagens e vídeo .mp4). Só imagens horizontais funcionam como fundo,
+  e sem letreiro ou menu à esquerda, onde fica o nome dele.
+- Abaixo da frase do topo, `proofs` no `content/site.json`: linhas curtas de destaque (El Hero e
+  Swift Student Challenge), cada uma com link para o projeto.
+- Abaixo: "Outros projetos" (só os que não estão no trailer), a faixa de prêmios
+  (`AwardStrip.jsx`, os prêmios com `"highlight": true`), depoimentos com efeito de digitação, blog, o convite "Prazer, Rinaldo" para o Sobre (`AboutTeaser.jsx`) e contato.
 - Cada projeto pode ter uma transição própria ao abrir a página (`src/transitions/`): leaves,
-  grau, rocket, wave, bats, vignette, soul.
+  grau, rocket, wave, bats, vignette, soul, flame.
 
 ## Currículos
 
@@ -60,10 +64,6 @@ Time (and Again). Está buscando vaga em estúdio, de preferência com pagamento
 
 ## Pendências
 
-1. **Página do Pavio** em `content/projects/pavio.json`. É um projeto dele, com ideia autoral,
-   feito como experimento para se atualizar nos processos de criação com IA. A página deve dizer
-   isso. Ainda falta ver o projeto em si (andamento, prints, link); perguntar onde ele está.
-2. Preencher `seo.siteUrl` em `content/site.json` com `https://rinaldosbj.github.io`.
-3. Pôr o link do portfólio no cabeçalho dos dois currículos e gerar os PDFs de novo.
-4. A capa do El Hero tem só 843 px de largura e fica um pouco borrada em tela grande; trocar
+1. Pôr o link do portfólio no cabeçalho dos dois currículos e gerar os PDFs de novo.
+2. A capa do El Hero tem só 843 px de largura e fica um pouco borrada em tela grande; trocar
    quando ele mandar uma maior.
